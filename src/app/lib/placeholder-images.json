@@ -1,11 +1,10 @@
-
 {
   "placeholderImages": [
     {
       "id": "hero-bg",
       "description": "Abstract cybersecurity network background",
-      "imageUrl": "https://picsum.photos/seed/cyber1/1200/600",
-      "imageHint": "cybersecurity network"
+      "imageUrl": "https://ramsinfosolutions.com/wp-content/uploads/2025/09/ai-cybersecurity.jpg",
+      "imageHint": "cybersecurity ai"
     },
     {
       "id": "course-ethical-hacking",
