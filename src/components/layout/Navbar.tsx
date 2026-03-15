@@ -33,37 +33,37 @@ export function Navbar() {
         {
           title: "SOC Training",
           items: [
-            { name: "SOC Analyst", href: "/courses#soc-analyst" },
-            { name: "SOC Admin", href: "/courses#soc-admin" },
+            { name: "SOC Analyst", href: "/trainings/soc-analyst" },
+            { name: "SOC Admin", href: "/trainings/soc-admin" },
           ]
         },
         {
           title: "SIEM Training",
           items: [
-            { name: "IBM QRadar", href: "/courses#qradar" },
-            { name: "Splunk", href: "/courses#splunk" },
-            { name: "Sentinel", href: "/courses#sentinel" },
-            { name: "Wazuh", href: "/courses#wazuh" },
+            { name: "IBM QRadar", href: "/trainings/qradar" },
+            { name: "Splunk", href: "/trainings/splunk" },
+            { name: "Sentinel", href: "/trainings/sentinel" },
+            { name: "Wazuh", href: "/trainings/wazuh" },
           ]
         },
         {
           title: "EDR Training",
           items: [
-            { name: "Microsoft Defender", href: "/courses#defender" },
+            { name: "Microsoft Defender", href: "/trainings/defender" },
           ]
         },
         {
           title: "PAM Training",
           items: [
-            { name: "CyberArk PAM", href: "/courses#cyberark-pam" },
-            { name: "BeyondTrust PAM", href: "/courses#beyondtrust-pam" },
+            { name: "CyberArk PAM", href: "/trainings/cyberark-pam" },
+            { name: "BeyondTrust PAM", href: "/trainings/beyondtrust-pam" },
           ]
         },
         {
           title: "EPM Training",
           items: [
-            { name: "CyberArk EPM", href: "/courses#cyberark-epm" },
-            { name: "BeyondTrust EPM", href: "/courses#beyondtrust-epm" },
+            { name: "CyberArk EPM", href: "/trainings/cyberark-epm" },
+            { name: "BeyondTrust EPM", href: "/trainings/beyondtrust-epm" },
           ]
         },
       ]
