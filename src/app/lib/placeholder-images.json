@@ -1,3 +1,4 @@
+
 {
   "placeholderImages": [
     {
@@ -29,6 +30,12 @@
       "description": "Expert cybersecurity instructor",
       "imageUrl": "https://picsum.photos/seed/inst1/200/200",
       "imageHint": "professional person"
+    },
+    {
+      "id": "about-intro-person",
+      "description": "Professional cybersecurity expert introduction",
+      "imageUrl": "https://ramsinfosolutions.com/wp-content/uploads/2025/09/cta1-1.webp",
+      "imageHint": "professional woman"
     }
   ]
 }
