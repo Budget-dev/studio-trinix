@@ -57,17 +57,13 @@ export function AboutIntro() {
           </div>
 
           <div className="relative aspect-[4/3] lg:aspect-square w-full max-w-xl mx-auto animate-in fade-in slide-in-from-right-8 duration-700">
-            <div className="absolute inset-0 bg-[#00CCFF]/5 rounded-[3rem] -rotate-3 scale-105" />
-            <div className="relative w-full h-full rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-white">
-              <Image 
-                src={introImg?.imageUrl || "https://ramsinfosolutions.com/wp-content/uploads/2025/09/cta1-1.webp"}
-                alt="Trinix Expert" 
-                fill 
-                className="object-cover"
-                data-ai-hint="professional woman"
-              />
-              <div className="absolute inset-0 bg-gradient-to-tr from-[#0F172A]/20 to-transparent" />
-            </div>
+            <Image 
+              src={introImg?.imageUrl || "https://ramsinfosolutions.com/wp-content/uploads/2025/09/cta1-1.webp"}
+              alt="Trinix Expert" 
+              fill 
+              className="object-contain"
+              data-ai-hint="professional woman"
+            />
           </div>
         </div>
       </div>
