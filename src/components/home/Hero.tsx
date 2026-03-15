@@ -43,7 +43,7 @@ export function Hero() {
               Empowering organizations and individuals with state-of-the-art cybersecurity solutions, specialized cloud infrastructure, and world-class training.
             </p>
             
-            <div className="flex flex-col sm:flex-row gap-5 pt-4">
+            <div className="flex flex-col sm:flex-row items-center gap-12 pt-4">
               <Button 
                 size="lg" 
                 asChild
@@ -54,14 +54,14 @@ export function Hero() {
                   <ArrowRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />
                 </Link>
               </Button>
-              <Button 
-                size="lg" 
-                variant="outline" 
-                asChild
-                className="border-white/20 text-white hover:bg-white/10"
-              >
-                <Link href="/courses">Explore Trainings</Link>
-              </Button>
+              
+              <Link href="/courses" className="btn-3d -mt-5">
+                <span />
+                <span />
+                <span />
+                <span />
+                <span>Explore Trainings</span>
+              </Link>
             </div>
           </div>
           
