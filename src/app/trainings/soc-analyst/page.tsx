@@ -1,4 +1,3 @@
-
 'use client';
 
 import Image from "next/image";
@@ -123,7 +122,7 @@ export default function SOCAnalystPage() {
                 </TableBody>
               </Table>
             </div>
-            <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl">
+            <div className="relative aspect-[4/3] rounded-3xl overflow-hidden">
               <Image 
                 src="https://ramsinfosolutions.com/wp-content/uploads/2025/09/SOC-Analyst-training.jpg"
                 alt="SOC Analyst Training Session"
@@ -235,8 +234,8 @@ export default function SOCAnalystPage() {
                 Enroll now and unlock exciting opportunities in this fast-growing field.
               </p>
             </div>
-            <Button size="lg" className="bg-[#4D4DFF] hover:bg-[#3D3DFF] text-white font-bold uppercase tracking-widest text-[11px] h-12 px-10 rounded-lg flex items-center gap-2">
-              Book Demo <ArrowRight className="w-4 h-4" />
+            <Button size="lg" className="flex items-center gap-2">
+              Apply Now <ArrowRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />
             </Button>
           </div>
         </div>

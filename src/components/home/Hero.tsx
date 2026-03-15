@@ -2,6 +2,7 @@ import Link from "next/link"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { PlaceHolderImages } from "@/lib/placeholder-images"
+import { ArrowRight } from "lucide-react"
 
 export function Hero() {
   const heroImg = PlaceHolderImages.find(img => img.id === 'hero-bg')
@@ -27,18 +28,19 @@ export function Hero() {
               Empowering organizations and individuals with state-of-the-art cybersecurity solutions, specialized cloud infrastructure, and world-class training.
             </p>
             
-            <div className="flex flex-col sm:flex-row gap-3 pt-2">
+            <div className="flex flex-col sm:flex-row gap-4 pt-2">
               <Button 
                 size="lg" 
-                className="h-11 px-6 text-[10px] font-bold bg-[#00CCFF] hover:bg-[#00B8E6] text-white rounded-lg shadow-lg shadow-[#00CCFF]/20 uppercase tracking-widest"
                 asChild
               >
-                <Link href="/auth/register">Get Started</Link>
+                <Link href="/auth/register" className="flex items-center gap-2">
+                  Get Started
+                  <ArrowRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />
+                </Link>
               </Button>
               <Button 
                 size="lg" 
                 variant="outline" 
-                className="h-11 px-6 text-[10px] font-bold border-2 border-[#0F172A] text-[#0F172A] hover:bg-[#0F172A] hover:text-white rounded-lg transition-all duration-300 uppercase tracking-widest bg-transparent"
                 asChild
               >
                 <Link href="/courses">Explore Trainings</Link>
