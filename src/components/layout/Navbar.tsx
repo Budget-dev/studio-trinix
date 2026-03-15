@@ -20,9 +20,9 @@ export function Navbar() {
   ]
 
   return (
-    <nav className="w-full bg-white border-b sticky top-0 z-50">
+    <header className="w-full bg-white border-b sticky top-0 z-50 overflow-hidden">
       <div className="container mx-auto px-4 h-24 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-3">
+        <Link href="/" className="flex items-center gap-3 shrink-0">
           <div className="bg-[#00CCFF] w-10 h-10 rounded-sm flex items-center justify-center">
             <span className="text-white font-bold text-2xl">T</span>
           </div>
@@ -38,7 +38,7 @@ export function Navbar() {
             <Link 
               key={item.name} 
               href={item.href} 
-              className="text-[13px] font-bold tracking-wider text-[#1A1A1A] hover:text-[#00CCFF] transition-colors"
+              className="text-[13px] font-bold tracking-[0.1em] text-[#1A1A1A] hover:text-[#00CCFF] transition-colors whitespace-nowrap"
             >
               {item.name}
             </Link>
@@ -63,6 +63,6 @@ export function Navbar() {
           </DropdownMenu>
         </div>
       </div>
-    </nav>
+    </header>
   )
 }

@@ -8,22 +8,22 @@ export function Hero() {
 
   return (
     <section className="relative pt-12 pb-20 md:pt-20 md:pb-32 bg-[#E6F7FF] min-h-[85vh] flex items-center overflow-hidden">
-      <div className="container mx-auto px-4">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
-          <div className="space-y-8 md:space-y-12 max-w-3xl z-10">
+      <div className="container mx-auto px-4 relative">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div className="space-y-8 md:space-y-12 max-w-2xl z-10">
             <div className="inline-flex items-center px-5 py-2 rounded-full bg-white/90 border border-[#00CCFF]/20 text-[11px] font-bold text-[#00CCFF] uppercase tracking-[0.15em] shadow-sm">
               The Future of Indian Cyber Defense
             </div>
             
             <div className="space-y-0">
-              <h1 className="font-headline text-6xl md:text-8xl lg:text-[100px] font-bold leading-[1.05] text-[#0F172A] tracking-tight">
+              <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl font-bold leading-[1.05] text-[#0F172A] tracking-tighter">
                 Make India<br />
                 More<br />
-                <span className="text-[#00CCFF] block">Cyberpowerful</span>
+                <span className="text-[#00CCFF] block break-words">Cyberpowerful</span>
               </h1>
             </div>
             
-            <p className="text-lg md:text-xl text-[#64748B] leading-relaxed max-w-xl font-medium">
+            <p className="text-lg md:text-xl text-[#64748B] leading-relaxed max-w-lg font-medium">
               Empowering organizations and individuals with state-of-the-art cybersecurity solutions, specialized cloud infrastructure, and world-class training.
             </p>
             
@@ -46,20 +46,22 @@ export function Hero() {
             </div>
           </div>
           
-          <div className="relative w-full aspect-[4/3] lg:aspect-square mt-12 lg:mt-0">
-            <div className="absolute inset-0 bg-[#0F172A] rounded-[3.5rem] overflow-hidden shadow-2xl">
-              <Image 
-                src={heroImg?.imageUrl || "https://picsum.photos/seed/desk/800/800"}
-                alt="Cybersecurity Workspace"
-                fill
-                data-ai-hint="man landscape"
-                className="object-cover opacity-90"
-                priority
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/40 to-transparent" />
+          <div className="relative w-full aspect-[4/3] lg:aspect-square mt-12 lg:mt-0 flex items-center justify-center">
+            {/* Removed negative inset to prevent component from going outside the container */}
+            <div className="relative w-full h-full p-4">
+              <div className="absolute inset-0 border-2 border-[#00CCFF]/20 rounded-[4rem] pointer-events-none" />
+              <div className="relative w-full h-full bg-[#0F172A] rounded-[3.5rem] overflow-hidden shadow-2xl">
+                <Image 
+                  src={heroImg?.imageUrl || "https://picsum.photos/seed/desk/800/800"}
+                  alt="Cybersecurity Workspace"
+                  fill
+                  data-ai-hint="cybersecurity workspace"
+                  className="object-cover opacity-90"
+                  priority
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/40 to-transparent" />
+              </div>
             </div>
-            {/* Decorative element to match image radius feel */}
-            <div className="absolute -inset-4 border-2 border-white/20 rounded-[4rem] pointer-events-none" />
           </div>
         </div>
       </div>
