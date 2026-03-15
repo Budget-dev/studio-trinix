@@ -1,7 +1,5 @@
-
 import Link from "next/link"
 import Image from "next/image"
-import { ShieldCheck, ArrowRight, Zap, Target } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { PlaceHolderImages } from "@/lib/placeholder-images"
 
@@ -9,59 +7,55 @@ export function Hero() {
   const heroImg = PlaceHolderImages.find(img => img.id === 'hero-bg')
 
   return (
-    <section className="relative overflow-hidden pt-20 pb-16 md:pt-32 md:pb-24">
+    <section className="relative pt-16 pb-24 md:pt-24 md:pb-32 bg-[#E6F7FF]">
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          <div className="space-y-8 animate-in fade-in slide-in-from-left-8 duration-700">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary border border-primary/20 text-xs font-bold uppercase tracking-wider">
-              <Zap className="w-3 h-3 fill-primary" />
-              Now Enrolling for 2024
+          <div className="space-y-8 max-w-2xl">
+            <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-white/80 border border-primary/20 text-[10px] font-bold text-primary uppercase tracking-[0.2em]">
+              The Future of Indian Cyber Defense
             </div>
-            <h1 className="font-headline text-5xl md:text-7xl font-bold leading-tight text-secondary">
-              Master the Art of <br />
-              <span className="text-primary italic">Cyber Defense</span>
+            
+            <h1 className="font-headline text-5xl md:text-8xl font-bold leading-[1.1] text-[#0F172A]">
+              Make India More<br />
+              <span className="text-[#00CCFF]">Cyberpowerful</span>
             </h1>
-            <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-xl">
-              From foundational networking to advanced penetration testing, gain the elite skills required to protect the digital frontier.
+            
+            <p className="text-lg md:text-xl text-[#64748B] leading-relaxed max-w-lg">
+              Empowering organizations and individuals with state-of-the-art cybersecurity solutions, specialized cloud infrastructure, and world-class training.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4">
-              <Button size="lg" className="h-14 px-8 text-lg font-semibold group shadow-lg shadow-primary/20" asChild>
-                <Link href="/courses">
-                  Browse Catalog
-                  <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
-                </Link>
+            
+            <div className="flex flex-col sm:flex-row gap-4 pt-4">
+              <Button 
+                size="lg" 
+                className="h-14 px-10 text-sm font-bold bg-[#00CCFF] hover:bg-[#00B8E6] text-white rounded-lg shadow-xl shadow-primary/20"
+                asChild
+              >
+                <Link href="/auth/register">Get Started</Link>
               </Button>
-              <Button size="lg" variant="outline" className="h-14 px-8 text-lg font-semibold border-2" asChild>
-                <Link href="/dashboard">View Demo Path</Link>
+              <Button 
+                size="lg" 
+                variant="outline" 
+                className="h-14 px-10 text-sm font-bold border-2 border-[#0F172A] text-[#0F172A] hover:bg-[#0F172A] hover:text-white rounded-lg transition-all duration-300"
+                asChild
+              >
+                <Link href="/courses">Explore Courses</Link>
               </Button>
-            </div>
-            <div className="flex items-center gap-6 pt-4 grayscale opacity-60">
-              <div className="flex items-center gap-2">
-                <ShieldCheck className="w-5 h-5" />
-                <span className="text-sm font-medium">Industry Certified</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <Target className="w-5 h-5" />
-                <span className="text-sm font-medium">Hands-on Labs</span>
-              </div>
             </div>
           </div>
           
-          <div className="relative animate-in fade-in slide-in-from-right-8 duration-1000">
-            <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+          <div className="relative w-full aspect-square md:aspect-[4/3] lg:aspect-square">
+            <div className="absolute inset-0 bg-[#0F172A] rounded-[2rem] overflow-hidden shadow-2xl">
               <Image 
-                src={heroImg?.imageUrl || ""}
-                alt={heroImg?.description || ""}
-                width={800}
-                height={600}
-                data-ai-hint={heroImg?.imageHint}
-                className="w-full h-auto object-cover hover:scale-105 transition-transform duration-700"
+                src={heroImg?.imageUrl || "https://picsum.photos/seed/desk/800/800"}
+                alt="Cybersecurity Workspace"
+                fill
+                data-ai-hint="computer desk"
+                className="object-cover opacity-90"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-secondary/40 to-transparent pointer-events-none" />
+              <div className="absolute inset-0 bg-gradient-to-tr from-[#0F172A]/40 to-transparent" />
             </div>
-            {/* Floating Decorative Elements */}
-            <div className="absolute -top-6 -right-6 w-32 h-32 bg-primary/20 rounded-full blur-3xl" />
-            <div className="absolute -bottom-10 -left-10 w-48 h-48 bg-secondary/10 rounded-full blur-3xl" />
+            {/* Soft decorative glow */}
+            <div className="absolute -z-10 -bottom-10 -right-10 w-64 h-64 bg-[#00CCFF]/10 rounded-full blur-[100px]" />
           </div>
         </div>
       </div>

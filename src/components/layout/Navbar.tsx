@@ -1,8 +1,7 @@
-
 "use client"
 
 import Link from "next/link"
-import { Shield, Menu, User, BookOpen, LayoutDashboard } from "lucide-react"
+import { Menu } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import {
   DropdownMenu,
@@ -12,36 +11,38 @@ import {
 } from "@/components/ui/dropdown-menu"
 
 export function Navbar() {
+  const navItems = [
+    { name: "HOME", href: "/" },
+    { name: "SERVICES", href: "#" },
+    { name: "COURSES", href: "/courses" },
+    { name: "ABOUT US", href: "#" },
+    { name: "CONTACT", href: "#" },
+  ]
+
   return (
-    <nav className="sticky top-0 z-50 w-full border-b bg-background/80 backdrop-blur-md">
-      <div className="container mx-auto px-4 h-16 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-2 group">
-          <div className="bg-primary p-1.5 rounded-lg group-hover:rotate-12 transition-transform duration-300">
-            <Shield className="w-6 h-6 text-primary-foreground" />
+    <nav className="w-full bg-white border-b">
+      <div className="container mx-auto px-4 h-20 flex items-center justify-between">
+        <Link href="/" className="flex items-center gap-3">
+          <div className="bg-[#00CCFF] w-10 h-10 rounded-sm flex items-center justify-center">
+            <span className="text-white font-bold text-2xl">T</span>
           </div>
-          <span className="font-headline text-xl font-bold tracking-tight text-secondary">
-            Trinix <span className="text-primary">CyberAcademy</span>
-          </span>
+          <div className="flex flex-col md:flex-row md:gap-1.5 leading-none">
+            <span className="font-headline text-xl font-bold text-[#1A1A1A]">TRINIX</span>
+            <span className="font-headline text-xl font-bold text-[#00CCFF]">GLOBAL</span>
+          </div>
         </Link>
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex items-center gap-8">
-          <Link href="/courses" className="text-sm font-medium hover:text-primary transition-colors flex items-center gap-1.5">
-            <BookOpen className="w-4 h-4" />
-            Courses
-          </Link>
-          <Link href="/dashboard" className="text-sm font-medium hover:text-primary transition-colors flex items-center gap-1.5">
-            <LayoutDashboard className="w-4 h-4" />
-            My Dashboard
-          </Link>
-          <div className="flex items-center gap-3 ml-4">
-            <Button variant="ghost" asChild>
-              <Link href="/auth/login">Login</Link>
-            </Button>
-            <Button asChild className="bg-primary hover:bg-primary/90">
-              <Link href="/auth/register">Get Started</Link>
-            </Button>
-          </div>
+        <div className="hidden md:flex items-center gap-10">
+          {navItems.map((item) => (
+            <Link 
+              key={item.name} 
+              href={item.href} 
+              className="text-xs font-bold tracking-wider text-[#1A1A1A] hover:text-primary transition-colors"
+            >
+              {item.name}
+            </Link>
+          ))}
         </div>
 
         {/* Mobile Nav */}
@@ -53,18 +54,11 @@ export function Navbar() {
               </Button>
             </DropdownMenuTrigger>
             <DropdownMenuContent align="end" className="w-48">
-              <DropdownMenuItem asChild>
-                <Link href="/courses">Courses</Link>
-              </DropdownMenuItem>
-              <DropdownMenuItem asChild>
-                <Link href="/dashboard">Dashboard</Link>
-              </DropdownMenuItem>
-              <DropdownMenuItem asChild>
-                <Link href="/auth/login">Login</Link>
-              </DropdownMenuItem>
-              <DropdownMenuItem asChild>
-                <Link href="/auth/register">Sign Up</Link>
-              </DropdownMenuItem>
+              {navItems.map((item) => (
+                <DropdownMenuItem key={item.name} asChild>
+                  <Link href={item.href} className="font-bold text-xs">{item.name}</Link>
+                </DropdownMenuItem>
+              ))}
             </DropdownMenuContent>
           </DropdownMenu>
         </div>
