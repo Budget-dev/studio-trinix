@@ -7,21 +7,27 @@ const SERVICES = [
     description: "High-performance virtual private servers with built-in DDoS protection and 99.9% uptime for your critical applications.",
     icon: Server,
     linkText: "View Pricing",
-    href: "/services#vps"
+    href: "/services#vps",
+    pricing: "$49",
+    features: ["NVMe SSD Storage", "DDoS Protection", "99.9% Uptime SLA"]
   },
   {
     title: "Managed SOC",
     description: "24/7 Security Operations Center monitoring, threat hunting, and incident response to keep your business resilient.",
     icon: Shield,
     linkText: "Learn More",
-    href: "/services#soc"
+    href: "/services#soc",
+    pricing: "Custom",
+    features: ["24/7 Monitoring", "Threat Intelligence", "Incident Response"]
   },
   {
     title: "Advanced Lab Access",
     description: "Virtual labs for vulnerability research and security testing in a controlled, isolated environment.",
     icon: FlaskConical,
     linkText: "Book a Demo",
-    href: "/services#lab"
+    href: "/services#lab",
+    pricing: "$29",
+    features: ["Sandbox Environment", "Vuln Research Tools", "Isolated Network"]
   }
 ]
 
@@ -40,29 +46,34 @@ export function Services() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           {SERVICES.map((service, index) => (
-            <div 
-              key={index} 
-              className="group p-10 rounded-[2.5rem] bg-white border-2 border-slate-100 shadow-xl shadow-blue-900/5 hover:border-[#00CCFF]/30 transition-all duration-300 flex flex-col items-start"
-            >
-              <div className="bg-[#E6F7FF] p-4 rounded-2xl mb-8 group-hover:bg-[#00CCFF] transition-colors duration-300">
-                <service.icon className="w-8 h-8 text-[#00CCFF] group-hover:text-white" />
+            <div key={index} className="service-plan group">
+              <div className="inner">
+                <span className="pricing">
+                  <span>
+                    {service.pricing} <small>{service.pricing.includes('$') ? '/ m' : ''}</small>
+                  </span>
+                </span>
+                <p className="title">{service.title}</p>
+                <p className="info">{service.description}</p>
+                <ul className="features">
+                  {service.features.map((feature, fIndex) => (
+                    <li key={fIndex}>
+                      <span className="icon">
+                        <svg height={24} width={24} viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M0 0h24v24H0z" fill="none" />
+                          <path fill="currentColor" d="M10 15.172l9.192-9.193 1.415 1.414L10 18l-6.364-6.364 1.414-1.414z" />
+                        </svg>
+                      </span>
+                      <span>{feature}</span>
+                    </li>
+                  ))}
+                </ul>
+                <div className="action">
+                  <Link className="plan-button" href={service.href}>
+                    {service.linkText}
+                  </Link>
+                </div>
               </div>
-              
-              <h3 className="font-headline text-2xl font-bold text-[#0F172A] mb-4">
-                {service.title}
-              </h3>
-              
-              <p className="text-[#64748B] text-sm leading-relaxed mb-10 flex-grow">
-                {service.description}
-              </p>
-              
-              <Link 
-                href={service.href}
-                className="inline-flex items-center text-[#00CCFF] font-bold text-[11px] uppercase tracking-widest hover:translate-x-1 transition-transform"
-              >
-                {service.linkText}
-                <ChevronRight className="w-4 h-4 ml-1" />
-              </Link>
             </div>
           ))}
         </div>

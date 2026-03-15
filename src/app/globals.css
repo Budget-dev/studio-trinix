@@ -42,6 +42,71 @@
 }
 
 @layer components {
+  /* Service Plan Card Styles */
+  .service-plan {
+    @apply rounded-2xl bg-white p-2.5 transition-all duration-300;
+    box-shadow: 0 30px 30px -25px rgba(0, 38, 255, 0.205);
+    color: #697e91;
+    max-width: 100%;
+  }
+
+  .service-plan strong {
+    @apply font-semibold;
+    color: #425275;
+  }
+
+  .service-plan .inner {
+    @apply flex flex-col p-5 pt-10 rounded-xl relative;
+    background-color: #ecf0ff;
+    align-items: flex-start;
+  }
+
+  .service-plan .pricing {
+    @apply absolute top-0 right-0 flex items-center px-3 py-2.5 text-xl font-semibold rounded-[99em_0_0_99em];
+    background-color: #bed6fb;
+    color: #425475;
+  }
+
+  .service-plan .pricing small {
+    @apply text-xs ml-1;
+    color: #707a91;
+  }
+
+  .service-plan .title {
+    @apply font-semibold text-xl;
+    color: #425675;
+  }
+
+  .service-plan .info {
+    @apply mt-3 text-sm leading-relaxed mb-4;
+  }
+
+  .service-plan .features {
+    @apply flex flex-col gap-3 mt-4 w-full;
+  }
+
+  .service-plan .features li {
+    @apply flex items-center gap-2 text-xs font-medium;
+  }
+
+  .service-plan .features .icon {
+    @apply inline-flex items-center justify-center rounded-full w-5 h-5 shrink-0;
+    background-color: #1FCAC5;
+    color: #fff;
+  }
+
+  .service-plan .features .icon svg {
+    @apply w-3.5 h-3.5;
+  }
+
+  .service-plan .action {
+    @apply w-full flex items-center justify-end mt-6;
+  }
+
+  .service-plan .plan-button {
+    @apply w-full py-2.5 px-3 bg-[#6558d3] hover:bg-[#4133B7] text-white font-medium text-lg text-center rounded-md transition-colors no-underline;
+  }
+
   /* Folder & Pencil Animation Button */
   .continue-application {
     --color: #fff;
