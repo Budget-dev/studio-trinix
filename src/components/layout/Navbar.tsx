@@ -1,7 +1,7 @@
 "use client"
 
 import Link from "next/link"
-import { Menu } from "lucide-react"
+import { Menu, ChevronDown } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import {
   DropdownMenu,
@@ -13,7 +13,15 @@ import {
 export function Navbar() {
   const navItems = [
     { name: "HOME", href: "/" },
-    { name: "SERVICES", href: "/services" },
+    { 
+      name: "SERVICES", 
+      href: "/services",
+      subItems: [
+        { name: "Virtual private servers (VPS)", href: "/services#vps" },
+        { name: "SOC as a service", href: "/services#soc" },
+        { name: "LAB as a service", href: "/services#lab" },
+      ]
+    },
     { name: "COURSES", href: "/courses" },
     { name: "ABOUT US", href: "/about" },
     { name: "CONTACT", href: "/contact" },
@@ -35,13 +43,28 @@ export function Navbar() {
         {/* Desktop Nav */}
         <div className="hidden md:flex items-center gap-6">
           {navItems.map((item) => (
-            <Link 
-              key={item.name} 
-              href={item.href} 
-              className="text-[9px] font-bold tracking-[0.05em] text-[#1A1A1A] hover:text-[#00CCFF] transition-colors whitespace-nowrap"
-            >
-              {item.name}
-            </Link>
+            item.subItems ? (
+              <DropdownMenu key={item.name}>
+                <DropdownMenuTrigger className="flex items-center gap-1 text-[9px] font-bold tracking-[0.05em] text-[#1A1A1A] hover:text-[#00CCFF] transition-colors outline-none">
+                  {item.name} <ChevronDown className="w-3 h-3" />
+                </DropdownMenuTrigger>
+                <DropdownMenuContent align="start" className="w-56 mt-2">
+                  {item.subItems.map((subItem) => (
+                    <DropdownMenuItem key={subItem.name} asChild>
+                      <Link href={subItem.href} className="text-[10px] font-bold py-2 cursor-pointer uppercase tracking-wider">{subItem.name}</Link>
+                    </DropdownMenuItem>
+                  ))}
+                </DropdownMenuContent>
+              </DropdownMenu>
+            ) : (
+              <Link 
+                key={item.name} 
+                href={item.href} 
+                className="text-[9px] font-bold tracking-[0.05em] text-[#1A1A1A] hover:text-[#00CCFF] transition-colors whitespace-nowrap"
+              >
+                {item.name}
+              </Link>
+            )
           ))}
         </div>
 
@@ -53,11 +76,22 @@ export function Navbar() {
                 <Menu className="h-4 w-4" />
               </Button>
             </DropdownMenuTrigger>
-            <DropdownMenuContent align="end" className="w-48">
+            <DropdownMenuContent align="end" className="w-64">
               {navItems.map((item) => (
-                <DropdownMenuItem key={item.name} asChild>
-                  <Link href={item.href} className="font-bold text-[10px]">{item.name}</Link>
-                </DropdownMenuItem>
+                item.subItems ? (
+                  <div key={item.name} className="px-2 py-1.5 border-b last:border-none">
+                    <div className="text-[10px] font-bold text-muted-foreground mb-1 px-2 uppercase tracking-widest">{item.name}</div>
+                    {item.subItems.map((subItem) => (
+                      <DropdownMenuItem key={subItem.name} asChild>
+                        <Link href={subItem.href} className="pl-4 font-bold text-[10px]">{subItem.name}</Link>
+                      </DropdownMenuItem>
+                    ))}
+                  </div>
+                ) : (
+                  <DropdownMenuItem key={item.name} asChild className="border-b last:border-none">
+                    <Link href={item.href} className="font-bold text-[10px] uppercase tracking-widest">{item.name}</Link>
+                  </DropdownMenuItem>
+                )
               ))}
             </DropdownMenuContent>
           </DropdownMenu>

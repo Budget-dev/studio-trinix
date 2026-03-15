@@ -1,4 +1,3 @@
-
 'use client';
 
 import { Cloud, Shield, FlaskConical, CheckCircle2, Headset, ShieldCheck, ArrowRight } from "lucide-react";
@@ -30,7 +29,7 @@ export default function ServicesPage() {
         <div className="container mx-auto px-4 max-w-6xl">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* VPS Card */}
-            <div className="bg-white rounded-[2rem] p-8 md:p-10 shadow-xl shadow-blue-500/5 border border-slate-100 flex flex-col items-center text-center">
+            <div id="vps" className="bg-white rounded-[2rem] p-8 md:p-10 shadow-xl shadow-blue-500/5 border border-slate-100 flex flex-col items-center text-center scroll-mt-24">
               <div className="bg-[#E6F7FF] p-4 rounded-2xl mb-8">
                 <Cloud className="w-8 h-8 text-[#00CCFF]" />
               </div>
@@ -56,7 +55,7 @@ export default function ServicesPage() {
             </div>
 
             {/* SOC Card */}
-            <div className="bg-white rounded-[2rem] p-8 md:p-10 shadow-xl shadow-blue-500/5 border border-slate-100 flex flex-col items-center text-center">
+            <div id="soc" className="bg-white rounded-[2rem] p-8 md:p-10 shadow-xl shadow-blue-500/5 border border-slate-100 flex flex-col items-center text-center scroll-mt-24">
               <div className="bg-[#E6F7FF] p-4 rounded-2xl mb-8">
                 <Shield className="w-8 h-8 text-[#00CCFF]" />
               </div>
@@ -82,7 +81,7 @@ export default function ServicesPage() {
             </div>
 
             {/* LAB Card */}
-            <div className="bg-white rounded-[2rem] p-8 md:p-10 shadow-xl shadow-blue-500/5 border border-slate-100 flex flex-col items-center text-center">
+            <div id="lab" className="bg-white rounded-[2rem] p-8 md:p-10 shadow-xl shadow-blue-500/5 border border-slate-100 flex flex-col items-center text-center scroll-mt-24">
               <div className="bg-[#E6F7FF] p-4 rounded-2xl mb-8">
                 <FlaskConical className="w-8 h-8 text-[#00CCFF]" />
               </div>
@@ -170,7 +169,6 @@ export default function ServicesPage() {
               </Link>
             </Button>
           </div>
-          {/* Decorative Elements */}
           <div className="absolute top-0 right-0 w-64 h-64 bg-blue-500/10 rounded-full blur-3xl -mr-32 -mt-32" />
           <div className="absolute bottom-0 left-0 w-64 h-64 bg-cyan-500/10 rounded-full blur-3xl -ml-32 -mb-32" />
         </div>
