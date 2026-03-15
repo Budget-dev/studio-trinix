@@ -68,10 +68,10 @@ export default function SOCAnalystPage() {
       {/* Hero Section */}
       <section className="relative h-[400px] flex items-center justify-center overflow-hidden">
         <Image 
-          src="https://picsum.photos/seed/soc-hero/1920/1080"
-          alt="SOC Hero"
+          src="https://ramsinfosolutions.com/wp-content/uploads/2025/09/SOC-Analyst.avif"
+          alt="SOC Analyst Training Banner"
           fill
-          className="object-cover brightness-[0.3]"
+          className="object-cover brightness-[0.4]"
           priority
         />
         <div className="container relative z-10 text-center">
