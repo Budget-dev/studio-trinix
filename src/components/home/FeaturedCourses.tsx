@@ -19,7 +19,7 @@ export function FeaturedCourses() {
             href="/courses" 
             className="text-[#00CCFF] font-bold text-xs uppercase tracking-widest border-b-2 border-[#00CCFF] pb-1 hover:text-[#00B8E6] hover:border-[#00B8E6] transition-colors self-start md:self-end mb-1"
           >
-            View All Courses
+            View All Trainings
           </Link>
         </div>
 

@@ -1,4 +1,3 @@
-
 'use client';
 
 import { Shield, BarChart3, Radio, Key, ArrowRight } from "lucide-react";
@@ -37,7 +36,7 @@ const PROGRAMS = [
   }
 ];
 
-export default function CoursesPage() {
+export default function TrainingsPage() {
   return (
     <div className="min-h-screen bg-white">
       {/* Hero Section */}
@@ -69,7 +68,7 @@ export default function CoursesPage() {
         <div className="container mx-auto px-4 max-w-6xl">
           <div className="mb-12">
             <h2 className="font-headline text-2xl font-bold text-[#0F172A] pb-2 border-b-4 border-[#00CCFF] w-fit">
-              Our Specialized Programs
+              Our Specialized Training Programs
             </h2>
           </div>
 
@@ -123,8 +122,6 @@ export default function CoursesPage() {
           </div>
         </div>
       </section>
-
-      {/* Page Content Continues... (CTA is in separate common component) */}
     </div>
   );
 }

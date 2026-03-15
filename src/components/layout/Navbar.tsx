@@ -22,7 +22,7 @@ export function Navbar() {
         { name: "LAB as a service", href: "/services#lab" },
       ]
     },
-    { name: "COURSES", href: "/courses" },
+    { name: "TRAININGS", href: "/courses" },
     { name: "ABOUT US", href: "/about" },
     { name: "CONTACT", href: "/contact" },
   ]
