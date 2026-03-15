@@ -1,4 +1,3 @@
-
 "use client"
 
 import Link from "next/link"
@@ -16,7 +15,7 @@ export function Navbar() {
     { name: "HOME", href: "/" },
     { name: "SERVICES", href: "/services" },
     { name: "COURSES", href: "/courses" },
-    { name: "ABOUT US", href: "#" },
+    { name: "ABOUT US", href: "/about" },
     { name: "CONTACT", href: "/contact" },
   ]
 
