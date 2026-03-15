@@ -20,13 +20,13 @@ export function Navbar() {
   ]
 
   return (
-    <nav className="w-full bg-white border-b">
-      <div className="container mx-auto px-4 h-20 flex items-center justify-between">
+    <nav className="w-full bg-white border-b sticky top-0 z-50">
+      <div className="container mx-auto px-4 h-24 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-3">
           <div className="bg-[#00CCFF] w-10 h-10 rounded-sm flex items-center justify-center">
             <span className="text-white font-bold text-2xl">T</span>
           </div>
-          <div className="flex flex-col md:flex-row md:gap-1.5 leading-none">
+          <div className="flex items-center gap-1.5 leading-none">
             <span className="font-headline text-xl font-bold text-[#1A1A1A]">TRINIX</span>
             <span className="font-headline text-xl font-bold text-[#00CCFF]">GLOBAL</span>
           </div>
@@ -38,7 +38,7 @@ export function Navbar() {
             <Link 
               key={item.name} 
               href={item.href} 
-              className="text-xs font-bold tracking-wider text-[#1A1A1A] hover:text-primary transition-colors"
+              className="text-[13px] font-bold tracking-wider text-[#1A1A1A] hover:text-[#00CCFF] transition-colors"
             >
               {item.name}
             </Link>
