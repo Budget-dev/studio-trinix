@@ -122,7 +122,7 @@ export default function SOCAnalystPage() {
                 </TableBody>
               </Table>
             </div>
-            <div className="relative aspect-video rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
+            <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl">
               <Image 
                 src="https://ramsinfosolutions.com/wp-content/uploads/2025/09/SOC-Analyst-training.jpg"
                 alt="SOC Analyst Training Session"
