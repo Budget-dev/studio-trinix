@@ -21,24 +21,24 @@ export function Navbar() {
 
   return (
     <header className="w-full bg-white border-b sticky top-0 z-50">
-      <div className="container mx-auto px-4 h-20 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-2.5 shrink-0">
-          <div className="bg-[#00CCFF] w-9 h-9 rounded-sm flex items-center justify-center">
-            <span className="text-white font-bold text-xl">T</span>
+      <div className="container mx-auto px-4 h-16 flex items-center justify-between">
+        <Link href="/" className="flex items-center gap-2 shrink-0">
+          <div className="bg-[#00CCFF] w-7 h-7 rounded-sm flex items-center justify-center">
+            <span className="text-white font-bold text-lg">T</span>
           </div>
           <div className="flex items-center gap-1 leading-none">
-            <span className="font-headline text-lg font-bold text-[#1A1A1A]">TRINIX</span>
-            <span className="font-headline text-lg font-bold text-[#00CCFF]">GLOBAL</span>
+            <span className="font-headline text-base font-bold text-[#1A1A1A]">TRINIX</span>
+            <span className="font-headline text-base font-bold text-[#00CCFF]">GLOBAL</span>
           </div>
         </Link>
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden md:flex items-center gap-6">
           {navItems.map((item) => (
             <Link 
               key={item.name} 
               href={item.href} 
-              className="text-[12px] font-bold tracking-[0.05em] text-[#1A1A1A] hover:text-[#00CCFF] transition-colors whitespace-nowrap"
+              className="text-[10px] font-bold tracking-[0.05em] text-[#1A1A1A] hover:text-[#00CCFF] transition-colors whitespace-nowrap"
             >
               {item.name}
             </Link>
@@ -49,14 +49,14 @@ export function Navbar() {
         <div className="md:hidden">
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
-              <Button variant="ghost" size="icon">
-                <Menu className="h-5 w-5" />
+              <Button variant="ghost" size="icon" className="h-8 w-8">
+                <Menu className="h-4 w-4" />
               </Button>
             </DropdownMenuTrigger>
             <DropdownMenuContent align="end" className="w-48">
               {navItems.map((item) => (
                 <DropdownMenuItem key={item.name} asChild>
-                  <Link href={item.href} className="font-bold text-xs">{item.name}</Link>
+                  <Link href={item.href} className="font-bold text-[10px]">{item.name}</Link>
                 </DropdownMenuItem>
               ))}
             </DropdownMenuContent>
