@@ -20,25 +20,25 @@ export function Navbar() {
   ]
 
   return (
-    <header className="w-full bg-white border-b sticky top-0 z-50 overflow-hidden">
-      <div className="container mx-auto px-4 h-24 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-3 shrink-0">
-          <div className="bg-[#00CCFF] w-10 h-10 rounded-sm flex items-center justify-center">
-            <span className="text-white font-bold text-2xl">T</span>
+    <header className="w-full bg-white border-b sticky top-0 z-50">
+      <div className="container mx-auto px-4 h-20 flex items-center justify-between">
+        <Link href="/" className="flex items-center gap-2.5 shrink-0">
+          <div className="bg-[#00CCFF] w-9 h-9 rounded-sm flex items-center justify-center">
+            <span className="text-white font-bold text-xl">T</span>
           </div>
-          <div className="flex items-center gap-1.5 leading-none">
-            <span className="font-headline text-xl font-bold text-[#1A1A1A]">TRINIX</span>
-            <span className="font-headline text-xl font-bold text-[#00CCFF]">GLOBAL</span>
+          <div className="flex items-center gap-1 leading-none">
+            <span className="font-headline text-lg font-bold text-[#1A1A1A]">TRINIX</span>
+            <span className="font-headline text-lg font-bold text-[#00CCFF]">GLOBAL</span>
           </div>
         </Link>
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex items-center gap-10">
+        <div className="hidden md:flex items-center gap-8">
           {navItems.map((item) => (
             <Link 
               key={item.name} 
               href={item.href} 
-              className="text-[13px] font-bold tracking-[0.1em] text-[#1A1A1A] hover:text-[#00CCFF] transition-colors whitespace-nowrap"
+              className="text-[12px] font-bold tracking-[0.05em] text-[#1A1A1A] hover:text-[#00CCFF] transition-colors whitespace-nowrap"
             >
               {item.name}
             </Link>
@@ -50,7 +50,7 @@ export function Navbar() {
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
               <Button variant="ghost" size="icon">
-                <Menu className="h-6 w-6" />
+                <Menu className="h-5 w-5" />
               </Button>
             </DropdownMenuTrigger>
             <DropdownMenuContent align="end" className="w-48">
