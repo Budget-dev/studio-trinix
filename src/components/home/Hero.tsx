@@ -54,7 +54,7 @@ export function Hero() {
                   src={heroImg?.imageUrl || "https://picsum.photos/seed/desk/800/800"}
                   alt="Cybersecurity Workspace"
                   fill
-                  data-ai-hint="cybersecurity workspace"
+                  data-ai-hint="cybersecurity ai"
                   className="object-cover opacity-90"
                   priority
                 />

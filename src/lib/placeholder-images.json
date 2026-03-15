@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "AI-powered cybersecurity concept",
+      "imageUrl": "https://ramsinfosolutions.com/wp-content/uploads/2025/09/ai-cybersecurity.jpg",
+      "imageHint": "cybersecurity ai"
+    },
+    {
+      "id": "course-ethical-hacking",
+      "description": "Ethical Hacking course thumbnail",
+      "imageUrl": "https://picsum.photos/seed/hack/600/400",
+      "imageHint": "hacker typing"
+    },
+    {
+      "id": "course-network-security",
+      "description": "Network Security course thumbnail",
+      "imageUrl": "https://picsum.photos/seed/net/600/400",
+      "imageHint": "server security"
+    },
+    {
+      "id": "course-cloud-security",
+      "description": "Cloud Security course thumbnail",
+      "imageUrl": "https://picsum.photos/seed/cloud/600/400",
+      "imageHint": "cloud computing"
+    },
+    {
+      "id": "instructor-1",
+      "description": "Expert cybersecurity instructor",
+      "imageUrl": "https://picsum.photos/seed/inst1/200/200",
+      "imageHint": "professional person"
+    }
+  ]
 }
