@@ -20,7 +20,13 @@ export function Hero() {
               <h1 className="font-headline text-4xl md:text-5xl lg:text-6xl font-bold leading-[1.05] text-[#0F172A] tracking-tighter">
                 Make India<br />
                 More<br />
-                <span className="text-[#00CCFF] inline-block break-words max-w-full">Cyberpowerful</span>
+                <div className="glitch-wrapper">
+                  <span className="glitch-text text-4xl md:text-5xl lg:text-6xl inline-block break-words">
+                    Cyberpowerful
+                    <span aria-hidden="true">Cyberpowerful</span>
+                    <span aria-hidden="true">Cyberpowerful</span>
+                  </span>
+                </div>
               </h1>
             </div>
             
