@@ -47,7 +47,6 @@ export function Hero() {
           </div>
           
           <div className="relative w-full aspect-[4/3] lg:aspect-square mt-12 lg:mt-0 flex items-center justify-center">
-            {/* Removed negative inset to prevent component from going outside the container */}
             <div className="relative w-full h-full p-4">
               <div className="absolute inset-0 border-2 border-[#00CCFF]/20 rounded-[4rem] pointer-events-none" />
               <div className="relative w-full h-full bg-[#0F172A] rounded-[3.5rem] overflow-hidden shadow-2xl">
