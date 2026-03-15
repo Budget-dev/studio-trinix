@@ -84,45 +84,45 @@ export default function SOCAnalystPage() {
       {/* Details Section */}
       <section className="py-20 bg-slate-50">
         <div className="container mx-auto px-4 max-w-6xl">
+          <h2 className="font-headline text-3xl font-bold text-[#0F172A] mb-12 text-left">
+            SOC Analyst Training Details [Online Classes]
+          </h2>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div className="space-y-6">
-              <h2 className="font-headline text-2xl font-bold text-[#0F172A] mb-8">
-                SOC Analyst Training Details [Online Classes]
-              </h2>
-              <div className="bg-[#0F172A] rounded-xl overflow-hidden shadow-2xl border border-white/10">
-                <Table>
-                  <TableHeader className="bg-[#003366]">
-                    <TableRow>
-                      <TableHead className="text-white font-bold uppercase tracking-wider text-[11px]">Training</TableHead>
-                      <TableHead className="text-white font-bold uppercase tracking-wider text-[11px]">Training Details</TableHead>
-                    </TableRow>
-                  </TableHeader>
-                  <TableBody>
-                    <TableRow className="border-b border-white/5">
-                      <TableCell className="text-slate-300 font-medium text-sm">Next batch Date & Time</TableCell>
-                      <TableCell className="text-[#00CCFF] font-bold text-sm">20th September 2025 – 10:00 AM IST</TableCell>
-                    </TableRow>
-                    <TableRow className="border-b border-white/5">
-                      <TableCell className="text-slate-300 font-medium text-sm">Training Modes</TableCell>
-                      <TableCell className="text-[#00CCFF] font-bold text-sm">Online & Offline</TableCell>
-                    </TableRow>
-                    <TableRow className="border-b border-white/5">
-                      <TableCell className="text-slate-300 font-medium text-sm">Contact Us</TableCell>
-                      <TableCell className="text-[#00CCFF] font-bold text-sm">info@trinixglobal.com</TableCell>
-                    </TableRow>
-                    <TableRow className="border-b border-white/5">
-                      <TableCell className="text-slate-300 font-medium text-sm">Course Duration</TableCell>
-                      <TableCell className="text-[#00CCFF] font-bold text-sm">60 Days (Monday to Friday)</TableCell>
-                    </TableRow>
-                    <TableRow>
-                      <TableCell className="text-slate-300 font-medium text-sm">Demo Class Details:</TableCell>
-                      <TableCell className="text-[#00CCFF] font-bold text-sm underline cursor-pointer">Enroll For the Free Demo</TableCell>
-                    </TableRow>
-                  </TableBody>
-                </Table>
-              </div>
+            <div className="bg-[#0F172A] rounded-2xl overflow-hidden shadow-2xl border border-white/5">
+              <Table>
+                <TableHeader className="bg-[#003366]">
+                  <TableRow className="hover:bg-transparent border-none">
+                    <TableHead className="text-white font-bold uppercase tracking-wider text-[11px] h-14">Training</TableHead>
+                    <TableHead className="text-white font-bold uppercase tracking-wider text-[11px] h-14">Training Details</TableHead>
+                  </TableRow>
+                </TableHeader>
+                <TableBody>
+                  <TableRow className="border-b border-white/5 hover:bg-white/5">
+                    <TableCell className="text-slate-300 font-medium text-sm py-5">Next batch Date & Time</TableCell>
+                    <TableCell className="text-[#00CCFF] font-bold text-sm py-5">20th September 2025 – 10:00 AM IST</TableCell>
+                  </TableRow>
+                  <TableRow className="border-b border-white/5 hover:bg-white/5">
+                    <TableCell className="text-slate-300 font-medium text-sm py-5">Training Modes</TableCell>
+                    <TableCell className="text-[#00CCFF] font-bold text-sm py-5">Online & Offline</TableCell>
+                  </TableRow>
+                  <TableRow className="border-b border-white/5 hover:bg-white/5">
+                    <TableCell className="text-slate-300 font-medium text-sm py-5">Contact Us</TableCell>
+                    <TableCell className="text-[#00CCFF] font-bold text-sm py-5">info@trinixglobal.com</TableCell>
+                  </TableRow>
+                  <TableRow className="border-b border-white/5 hover:bg-white/5">
+                    <TableCell className="text-slate-300 font-medium text-sm py-5">Course Duration</TableCell>
+                    <TableCell className="text-[#00CCFF] font-bold text-sm py-5">60 Days (Monday to Friday)</TableCell>
+                  </TableRow>
+                  <TableRow className="hover:bg-white/5 border-none">
+                    <TableCell className="text-slate-300 font-medium text-sm py-5">Demo Class Details:</TableCell>
+                    <TableCell className="text-[#00CCFF] font-bold text-sm py-5">
+                      <span className="underline cursor-pointer hover:text-white transition-colors">Enroll For the Free Demo</span>
+                    </TableCell>
+                  </TableRow>
+                </TableBody>
+              </Table>
             </div>
-            <div className="relative aspect-video rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+            <div className="relative aspect-video rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
               <Image 
                 src="https://ramsinfosolutions.com/wp-content/uploads/2025/09/SOC-Analyst-training.jpg"
                 alt="SOC Analyst Training Session"
