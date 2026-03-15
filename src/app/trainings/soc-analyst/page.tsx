@@ -124,8 +124,8 @@ export default function SOCAnalystPage() {
             </div>
             <div className="relative aspect-video rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
               <Image 
-                src="https://picsum.photos/seed/soc-expert/800/600"
-                alt="Expert Instructor"
+                src="https://ramsinfosolutions.com/wp-content/uploads/2025/09/SOC-Analyst-training.jpg"
+                alt="SOC Analyst Training Session"
                 fill
                 className="object-cover"
               />
