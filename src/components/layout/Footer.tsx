@@ -1,30 +1,52 @@
-
 import Link from "next/link"
-import { Shield, ShieldCheck } from "lucide-react"
 
 export function Footer() {
   return (
-    <footer className="bg-white border-t border-slate-100 py-8">
-      <div className="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-6">
-        <Link href="/" className="flex items-center gap-2">
-          <div className="bg-[#00CCFF] w-6 h-6 rounded-sm flex items-center justify-center">
-            <span className="text-white font-bold text-sm">T</span>
+    <footer className="bg-slate-50 border-t border-slate-100 py-16">
+      <div className="container mx-auto px-4">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-8">
+          {/* Brand Info */}
+          <div className="md:col-span-5 space-y-6">
+            <Link href="/" className="flex items-center gap-2">
+              <div className="bg-[#00CCFF] w-6 h-6 rounded-sm flex items-center justify-center">
+                <span className="text-white font-bold text-sm">T</span>
+              </div>
+              <div className="flex items-center gap-1 leading-none">
+                <span className="font-headline text-sm font-bold text-[#1A1A1A]">TRINIX</span>
+                <span className="font-headline text-sm font-bold text-[#00CCFF]">GLOBAL</span>
+              </div>
+            </Link>
+            <p className="text-slate-500 text-sm leading-relaxed max-w-sm">
+              Empowering the next generation of cybersecurity experts and building a resilient digital world.
+            </p>
           </div>
-          <div className="flex items-center gap-1 leading-none">
-            <span className="font-headline text-sm font-bold text-[#1A1A1A]">TRINIX</span>
-            <span className="font-headline text-sm font-bold text-[#00CCFF]">GLOBAL</span>
-          </div>
-        </Link>
-        
-        <p className="text-slate-400 text-[11px] font-medium uppercase tracking-widest">
-          © {new Date().getFullYear()} Trinix Infosec Solutions (OPC). All Rights Reserved.
-        </p>
 
-        <div className="flex items-center gap-4 text-slate-300">
-          <Shield className="w-4 h-4" />
-          <ShieldCheck className="w-4 h-4" />
-          <div className="h-4 w-[1px] bg-slate-200" />
-          <span className="text-[10px] font-bold text-[#1A1A1A] tracking-wider">SECURE</span>
+          {/* Quick Links */}
+          <div className="md:col-span-3">
+            <h4 className="font-headline text-sm font-bold text-[#1A1A1A] mb-6 uppercase tracking-wider">Quick Links</h4>
+            <ul className="space-y-4">
+              <li><Link href="/about" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Our Story</Link></li>
+              <li><Link href="/about" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Our Mission</Link></li>
+              <li><Link href="/about" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Global Presence</Link></li>
+              <li><Link href="#" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Careers</Link></li>
+            </ul>
+          </div>
+
+          {/* Legal */}
+          <div className="md:col-span-4">
+            <h4 className="font-headline text-sm font-bold text-[#1A1A1A] mb-6 uppercase tracking-wider">Legal</h4>
+            <ul className="space-y-4">
+              <li><Link href="#" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Privacy Policy</Link></li>
+              <li><Link href="#" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Terms of Service</Link></li>
+              <li><Link href="#" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Cookie Policy</Link></li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="mt-16 pt-8 border-t border-slate-200">
+          <p className="text-slate-400 text-[10px] font-medium uppercase tracking-widest text-center">
+            © {new Date().getFullYear()} Trinix Infosec Solutions (OPC). All Rights Reserved.
+          </p>
         </div>
       </div>
     </footer>
