@@ -1,0 +1,35 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Abstract cybersecurity network background",
+      "imageUrl": "https://picsum.photos/seed/cyber1/1200/600",
+      "imageHint": "cybersecurity network"
+    },
+    {
+      "id": "course-ethical-hacking",
+      "description": "Ethical Hacking course thumbnail",
+      "imageUrl": "https://picsum.photos/seed/hack/600/400",
+      "imageHint": "hacker typing"
+    },
+    {
+      "id": "course-network-security",
+      "description": "Network Security course thumbnail",
+      "imageUrl": "https://picsum.photos/seed/net/600/400",
+      "imageHint": "server security"
+    },
+    {
+      "id": "course-cloud-security",
+      "description": "Cloud Security course thumbnail",
+      "imageUrl": "https://picsum.photos/seed/cloud/600/400",
+      "imageHint": "cloud computing"
+    },
+    {
+      "id": "instructor-1",
+      "description": "Expert cybersecurity instructor",
+      "imageUrl": "https://picsum.photos/seed/inst1/200/200",
+      "imageHint": "professional person"
+    }
+  ]
+}
