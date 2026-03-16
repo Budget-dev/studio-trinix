@@ -14,29 +14,23 @@ export default function ContactPage() {
     e.preventDefault();
     setIsSubmitting(true);
     
-    // Redirect to WhatsApp after the 4-second animation
     setTimeout(() => {
-      const phoneNumber = "918001234567"; // Professional number from contact info
-      const message = "Hello Trinix Global, I would like to inquire about your cybersecurity training programs.";
+      const phoneNumber = "918001234567";
+      const message = "Hello Trinix Global, I am requesting a secure session regarding your cybersecurity programs.";
       const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
       window.open(url, '_blank');
       setIsSubmitting(false);
-    }, 4000); // 4 seconds animation duration
+    }, 4000);
   };
 
   return (
     <div className="min-h-screen bg-white">
-      {/* Custom Styles for the High-Visibility Animated Button */}
+      {/* High-Visibility AI Styles */}
       <style dangerouslySetInnerHTML={{ __html: `
         .ai-wrapper {
           --accent-1: #00CCFF;
-          --accent-2: #006bb3;
-          --accent-3: #00CCFF;
-          --accent-4: rgba(0, 204, 255, 0.8);
           --light-1: rgba(0, 204, 255, 0.4);
-          --light-2: rgba(0, 107, 179, 0.4);
           --duration: 4s;
-          --transition: 0.5s;
           position: relative;
           display: flex;
           justify-content: center;
@@ -44,246 +38,127 @@ export default function ContactPage() {
           width: 100%;
           height: 140px;
         }
-        .ai-light-1, .ai-light-2 {
-          pointer-events: none;
-          position: absolute;
-          top: -30px;
-          left: -40px;
-          width: 120px;
-          height: 80px;
-          border-radius: 50%;
-          background-color: var(--light-1);
-          filter: blur(30px);
-          z-index: 1;
-          transition: opacity var(--transition) ease, transform var(--transition) ease;
-          opacity: 0.5;
-        }
-        .ai-light-2 {
-          top: auto;
-          bottom: -30px;
-          left: auto;
-          right: -30px;
-          width: 100px;
-          height: 50px;
-          background-color: var(--light-2);
-          opacity: 0.35;
-        }
-        .ai-bg {
-          position: absolute;
-          z-index: 0;
-          fill: none;
-          transition: filter var(--transition) ease;
-        }
-        .ai-line-bg { stroke: rgba(0, 107, 179, 0.15); stroke-width: 0.75; }
-        .ai-line {
-          stroke: none;
-          stroke-width: 0;
-          stroke-dasharray: 20 60;
-          transition: stroke var(--transition) ease-in-out;
-        }
-        .ai-dot { fill: #94a3b8; opacity: 0.4; transition: fill var(--transition) ease; }
         .ai-btn-core {
           position: relative;
           z-index: 10;
-          width: 220px;
-          height: 56px;
-          border-radius: 14px;
+          width: 240px;
+          height: 60px;
+          border-radius: 16px;
           background-color: #0f172a;
           color: #fff;
           border: 2px solid #1e293b;
           font-size: 14px;
           font-weight: 700;
           text-transform: uppercase;
-          letter-spacing: 0.15em;
+          letter-spacing: 0.2em;
           cursor: pointer;
-          transition: all var(--transition) ease;
+          transition: all 0.5s ease;
           box-shadow: 0 10px 40px -15px var(--light-1);
           display: flex;
           align-items: center;
           justify-content: center;
           overflow: hidden;
         }
-        .ai-btn-core:hover { transform: scale(1.05); border-color: var(--accent-1); box-shadow: 0 15px 50px -10px var(--light-1); }
-        .ai-btn-core .txt-1 { position: absolute; opacity: 1; transition: opacity 0.4s ease; }
-        .ai-btn-core .txt-2 { position: absolute; opacity: 0; transition: opacity 0.4s ease; }
-        
-        /* Animation States */
-        .animating .ai-btn-core { border-color: var(--accent-1); animation: ai-pulse var(--duration) ease-in-out infinite; }
-        .animating .txt-1 { opacity: 0; }
-        .animating .txt-2 { opacity: 1; animation: ai-pulse-text var(--duration) ease-in-out infinite; }
-        .animating .ai-dot { animation: ai-dot-opac calc(var(--duration) * 0.5) linear infinite; fill: var(--accent-1); opacity: 1; }
-        .animating .ai-line { animation: ai-dash var(--duration) ease-out infinite; stroke-width: 1.5; }
-        .animating .ai-bg { filter: drop-shadow(0px 0px 8px var(--accent-1)); }
-        .animating .ai-light-1, .animating .ai-light-2 { opacity: 0.9; transform: scale(1.2); }
-
-        @keyframes ai-pulse-text { 0%, 100% { text-shadow: 0 0 2px rgba(0,0,0,0); } 50% { text-shadow: 0 0 20px var(--accent-1); } }
-        @keyframes ai-dot-opac { 0%, 100% { opacity: 0.2; } 20% { opacity: 1; } }
-        @keyframes ai-pulse {
-          0%, 100% { box-shadow: 0 0 20px var(--light-2); border-color: #1e293b; }
-          50% { box-shadow: 0 0 60px 5px var(--light-1); border-color: var(--accent-1); }
-        }
-        @keyframes ai-dash {
-          0% { stroke-dashoffset: 0; stroke: var(--accent-4); }
-          50% { stroke-dashoffset: 100; stroke: var(--accent-1); }
-          100% { stroke-dashoffset: 200; stroke: var(--accent-4); }
-        }
+        .animating .ai-btn-core { border-color: var(--accent-1); box-shadow: 0 0 40px var(--light-1); animation: ai-pulse var(--duration) infinite; }
+        .animating .txt-1 { display: none; }
+        .animating .txt-2 { display: block; animation: ai-text-pulse 2s infinite; }
+        .txt-2 { display: none; }
+        @keyframes ai-pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.05); opacity: 0.9; } }
+        @keyframes ai-text-pulse { 0%, 100% { opacity: 1; text-shadow: 0 0 10px #00CCFF; } 50% { opacity: 0.5; text-shadow: 0 0 0px #00CCFF; } }
       ` }} />
 
       {/* Hero Section */}
-      <section className="bg-[#E6F7FF] py-20">
-        <div className="container mx-auto px-4 text-center max-w-4xl">
-          <h1 className="font-headline text-4xl md:text-5xl lg:text-6xl font-bold text-[#0F172A] mb-6 tracking-tight">
-            Connect with <span className="text-[#00CCFF]">Trinix Global</span>
+      <section className="bg-[#E6F7FF] py-28 relative overflow-hidden">
+        <div className="container mx-auto px-4 text-center max-w-5xl animate-in fade-in slide-in-from-top-8 duration-1000">
+          <h1 className="font-headline text-5xl md:text-7xl font-bold text-[#0F172A] mb-10 tracking-tighter">
+            ESTABLISH <span className="text-[#00CCFF]">CONTACT</span>
           </h1>
-          <p className="text-[#64748B] text-lg max-w-2xl mx-auto font-medium">
-            Have questions about our training programs or infrastructure services? 
-            Our team of security experts is ready to help you fortify your future.
+          <p className="text-[#64748B] text-lg md:text-xl max-w-2xl mx-auto font-medium leading-relaxed">
+            Ready to fortify your future? Our elite security team is standing by to help you navigate the modern cyber landscape.
           </p>
         </div>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,204,255,0.05),transparent)] pointer-events-none" />
       </section>
 
-      <section className="py-24">
-        <div className="container mx-auto px-4 max-w-6xl">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
+      <section className="py-32">
+        <div className="container mx-auto px-4 max-w-7xl">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-24">
             {/* Contact Info */}
-            <div className="space-y-12">
+            <div className="space-y-16 animate-in fade-in slide-in-from-left-12 duration-1000">
               <div>
-                <h2 className="font-headline text-3xl font-bold text-[#0F172A] mb-6">Get in Touch</h2>
-                <p className="text-[#64748B] leading-relaxed mb-8">
-                  Whether you're looking for corporate training or individual skill development, 
-                  we're here to provide the guidance you need. Reach out through any of our 
-                  channels below.
+                <h2 className="font-headline text-4xl font-bold text-[#0F172A] mb-8">Direct Access</h2>
+                <p className="text-[#64748B] text-lg leading-relaxed mb-10 font-medium">
+                  Whether you're looking for corporate infrastructure training or individual skill mastery, reach out through our encrypted channels.
                 </p>
               </div>
 
-              <div className="grid gap-8">
-                <div className="flex items-start gap-5">
-                  <div className="bg-[#E6F7FF] p-4 rounded-2xl shrink-0">
-                    <Mail className="w-6 h-6 text-[#00CCFF]" />
+              <div className="space-y-10">
+                {[
+                  { icon: Mail, label: "Email Securely", val: "info@trinixglobal.com" },
+                  { icon: Phone, label: "Hotline", val: "+91 (800) 123-4567" },
+                  { icon: MapPin, label: "Hub Location", val: "Digital Defense Hub, Sector 62, Noida, India" }
+                ].map((item, idx) => (
+                  <div key={idx} className="flex items-start gap-6 group">
+                    <div className="bg-[#E6F7FF] p-5 rounded-2xl shrink-0 group-hover:bg-[#00CCFF] transition-colors duration-500">
+                      <item.icon className="w-7 h-7 text-[#00CCFF] group-hover:text-white transition-colors duration-500" />
+                    </div>
+                    <div>
+                      <h4 className="font-headline font-bold text-[#0F172A] text-xl mb-1">{item.label}</h4>
+                      <p className="text-[#64748B] font-medium text-lg">{item.val}</p>
+                    </div>
                   </div>
-                  <div>
-                    <h4 className="font-headline font-bold text-[#0F172A] text-lg mb-1">Email Us</h4>
-                    <p className="text-[#64748B] font-medium">info@trinixglobal.com</p>
-                    <p className="text-[#64748B] font-medium">support@trinixglobal.com</p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-5">
-                  <div className="bg-[#E6F7FF] p-4 rounded-2xl shrink-0">
-                    <Phone className="w-6 h-6 text-[#00CCFF]" />
-                  </div>
-                  <div>
-                    <h4 className="font-headline font-bold text-[#0F172A] text-lg mb-1">Call Us</h4>
-                    <p className="text-[#64748B] font-medium">+91 (800) 123-4567</p>
-                    <p className="text-[#64748B] font-medium">Mon - Fri, 9:00 AM - 6:00 PM IST</p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-5">
-                  <div className="bg-[#E6F7FF] p-4 rounded-2xl shrink-0">
-                    <MapPin className="w-6 h-6 text-[#00CCFF]" />
-                  </div>
-                  <div>
-                    <h4 className="font-headline font-bold text-[#0F172A] text-lg mb-1">Visit Us</h4>
-                    <p className="text-[#64748B] font-medium">
-                      Trinix Infosec Solutions (OPC)<br />
-                      Digital Defense Hub, Sector 62<br />
-                      Noida, Uttar Pradesh, India
-                    </p>
-                  </div>
-                </div>
+                ))}
               </div>
 
-              <div className="bg-slate-50 border border-slate-100 p-8 rounded-[2rem] flex items-center gap-6">
-                <div className="bg-white p-3 rounded-xl shadow-sm">
-                  <Clock className="w-6 h-6 text-[#00CCFF]" />
+              <div className="bg-slate-50 border border-slate-100 p-10 rounded-[2.5rem] flex items-center gap-8 shadow-sm">
+                <div className="bg-white p-4 rounded-2xl shadow-sm">
+                  <Clock className="w-8 h-8 text-[#00CCFF]" />
                 </div>
                 <div>
-                  <p className="text-[#0F172A] font-bold text-sm">Typical Response Time</p>
-                  <p className="text-[#64748B] text-xs font-medium">Within 24 business hours</p>
+                  <p className="text-[#0F172A] font-bold text-lg">Response Time SLA</p>
+                  <p className="text-[#64748B] font-medium">Guaranteed within 24 business hours</p>
                 </div>
               </div>
             </div>
 
             {/* Contact Form */}
-            <div>
-              <Card className="border-none shadow-2xl shadow-blue-900/10 rounded-[2.5rem] overflow-hidden">
-                <CardContent className="p-10 md:p-12">
-                  <div className="flex items-center gap-3 mb-8">
-                    <MessageSquare className="w-5 h-5 text-[#00CCFF]" />
-                    <h3 className="font-headline text-2xl font-bold text-[#0F172A]">Send a Message</h3>
+            <div className="animate-in fade-in slide-in-from-right-12 duration-1000">
+              <Card className="border-none shadow-2xl shadow-blue-900/10 rounded-[3rem] overflow-hidden">
+                <CardContent className="p-12 md:p-16">
+                  <div className="flex items-center gap-4 mb-12">
+                    <MessageSquare className="w-6 h-6 text-[#00CCFF]" />
+                    <h3 className="font-headline text-3xl font-bold text-[#0F172A]">Secure Message</h3>
                   </div>
                   
-                  <form onSubmit={handleFormSubmit} className="space-y-6">
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                      <div className="space-y-2">
-                        <label className="text-[10px] font-bold text-[#64748B] uppercase tracking-widest ml-1">Full Name</label>
-                        <Input placeholder="John Doe" className="h-12 border-slate-200 focus:border-[#00CCFF] rounded-xl" required />
+                  <form onSubmit={handleFormSubmit} className="space-y-8">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                      <div className="space-y-3">
+                        <label className="text-[11px] font-bold text-[#64748B] uppercase tracking-widest ml-1">Agent Name</label>
+                        <Input placeholder="John Doe" className="h-14 border-slate-200 focus:border-[#00CCFF] rounded-xl text-lg px-6" required />
                       </div>
-                      <div className="space-y-2">
-                        <label className="text-[10px] font-bold text-[#64748B] uppercase tracking-widest ml-1">Email Address</label>
-                        <Input type="email" placeholder="john@example.com" className="h-12 border-slate-200 focus:border-[#00CCFF] rounded-xl" required />
+                      <div className="space-y-3">
+                        <label className="text-[11px] font-bold text-[#64748B] uppercase tracking-widest ml-1">Secure Email</label>
+                        <Input type="email" placeholder="john@example.com" className="h-14 border-slate-200 focus:border-[#00CCFF] rounded-xl text-lg px-6" required />
                       </div>
                     </div>
                     
-                    <div className="space-y-2">
-                      <label className="text-[10px] font-bold text-[#64748B] uppercase tracking-widest ml-1">Subject</label>
-                      <Input placeholder="Inquiry about SOC Training" className="h-12 border-slate-200 focus:border-[#00CCFF] rounded-xl" required />
+                    <div className="space-y-3">
+                      <label className="text-[11px] font-bold text-[#64748B] uppercase tracking-widest ml-1">Communication Topic</label>
+                      <Input placeholder="SOC Training Inquiry" className="h-14 border-slate-200 focus:border-[#00CCFF] rounded-xl text-lg px-6" required />
                     </div>
 
-                    <div className="space-y-2">
-                      <label className="text-[10px] font-bold text-[#64748B] uppercase tracking-widest ml-1">Your Message</label>
-                      <Textarea placeholder="How can we help you?" className="min-h-[120px] border-slate-200 focus:border-[#00CCFF] rounded-xl resize-none" required />
+                    <div className="space-y-3">
+                      <label className="text-[11px] font-bold text-[#64748B] uppercase tracking-widest ml-1">Mission Details</label>
+                      <Textarea placeholder="Describe your requirements..." className="min-h-[160px] border-slate-200 focus:border-[#00CCFF] rounded-xl resize-none text-lg p-6" required />
                     </div>
 
-                    {/* Highly Visible Animated Button */}
-                    <div className={`ai-wrapper ${isSubmitting ? 'animating' : ''}`}>
-                      <div className="ai-light-1" />
-                      <div className="ai-light-2" />
+                    {/* Animated Secure Link Button */}
+                    <div className={`ai-wrapper ${isSubmitting ? 'animating' : ''} pt-6`}>
                       <button type="submit" className="ai-btn-core" disabled={isSubmitting}>
-                        <span className="txt-1">Send Message</span>
-                        <span className="txt-2">Thinking...</span>
+                        <span className="txt-1">Establish Link</span>
+                        <span className="txt-2">Establishing...</span>
                       </button>
-                      <svg className="ai-bg" xmlns="http://www.w3.org/2000/svg" viewBox="70 70 160 160" width={320} height={320}>
-                        <line className="ai-line-bg" x1={150} y1="143.58" x2={150} y2="97.31" />
-                        <line className="ai-line-bg" x1="157.98" y1="143.58" x2="157.98" y2="112.08" />
-                        <line className="ai-line-bg" x1="142.02" y1="143.58" x2="142.02" y2="118.08" />
-                        <line className="ai-line-bg" x1="130.05" y1="143.58" x2="130.05" y2="133.79" />
-                        <line className="ai-line-bg" x1="138.03" y1="143.58" x2="138.03" y2="131.83" />
-                        <line className="ai-line-bg" x1="146.01" y1="143.58" x2="146.01" y2="129.15" />
-                        <line className="ai-line-bg" x1="153.99" y1="143.58" x2="153.99" y2="129.15" />
-                        <line className="ai-line-bg" x1="161.97" y1="143.58" x2="161.97" y2="131.83" />
-                        <line className="ai-line-bg" x1="169.95" y1="143.58" x2="169.95" y2="133.79" />
-                        <path className="ai-line-bg" d="M126.06,143.58v-10.37c0-.72-.29-1.41-.8-1.92l-4.28-4.28c-.51-.51-.8-1.2-.8-1.92v-12.37" />
-                        <path className="ai-line-bg" d="M165.96,143.58v-18.37c0-.72.29-1.41.8-1.92l4.28-4.28c.51-.51.8-1.2.8-1.92v-14.37" />
-                        <path className="ai-line-bg" d="M173.94,143.58v-10.37c0-.72.29-1.41.8-1.92l4.28-4.28c.51-.51.8-1.2.8-1.92v-10.69" />
-                        <path className="ai-line-bg" d="M134.04,143.58v-20.37c0-.72-.29-1.41-.8-1.92l-4.28-4.28c-.51-.51-.8-1.2-.8-1.92v-9.37" />
-                        <line className="ai-line-bg" x1="176.04" y1={150} x2="217.32" y2={150} />
-                        <path className="ai-line-bg" d="M176.04,153.99h13.37c.72,0,1.41.29,1.92.8l4.28,4.28c.51.51,1.2.8,1.92.8h14.37" />
-                        <path className="ai-line-bg" d="M176.04,146.01h15.37c.72,0,1.41-.29,1.92-.8l4.28-4.28c.51-.51,1.2-.8,1.92-.8h9.37" />
-                        <line className="ai-line-bg" x1="123.96" y1={150} x2="82.68" y2={150} />
-                        <path className="ai-line-bg" d="M123.96,146.01h-13.37c-.72,0-1.41-.29-1.92-.8l-4.28-4.28c-.51-.51-1.2-.8-1.92-.8h-14.37" />
-                        <path className="ai-line-bg" d="M123.96,153.99h-15.37c-.72,0-1.41.29-1.92.8l-4.28,4.28c-.51.51-1.2.8-1.92.8h-9.37" />
-                        <line className="ai-line-bg" x1={150} y1="156.42" x2={150} y2="202.69" />
-                        
-                        {/* High Visibility Animated Lines */}
-                        <line className="ai-line" x1={150} y1="143.58" x2={150} y2="97.31" />
-                        <line className="ai-line" x1="157.98" y1="143.58" x2="157.98" y2="112.08" />
-                        <line className="ai-line" x1="142.02" y1="143.58" x2="142.02" y2="118.08" />
-                        <line className="ai-line" x1="176.04" y1={150} x2="217.32" y2={150} />
-                        <line className="ai-line" x1="123.96" y1={150} x2="82.68" y2={150} />
-                        <line className="ai-line" x1={150} y1="156.42" x2={150} y2="202.69" />
-
-                        {/* High Visibility Animated Dots */}
-                        <circle className="ai-dot" cx={150} cy="96.13" r="1.5" />
-                        <circle className="ai-dot" cx="157.98" cy="110.91" r="1.5" />
-                        <circle className="ai-dot" cx="142.02" cy="116.91" r="1.5" />
-                        <circle className="ai-dot" cx="218.49" cy={150} r="1.5" />
-                        <circle className="ai-dot" cx="81.51" cy={150} r="1.5" />
-                        <circle className="ai-dot" cx={150} cy="203.87" r="1.5" />
-                      </svg>
                     </div>
-
                   </form>
                 </CardContent>
               </Card>
