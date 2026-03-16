@@ -100,7 +100,7 @@ export function Hero() {
                   </div>
                 </div>
 
-                <div className="absolute top-1/2 -right-4 -translate-y-1/2 animate-in fade-in slide-in-from-right-4 duration-700 delay-500">
+                <div className="absolute top-[72%] -right-8 -translate-y-1/2 animate-in fade-in slide-in-from-right-4 duration-700 delay-500">
                   <div className="bg-black/60 backdrop-blur-md border border-red-500/30 p-3 rounded-xl shadow-xl">
                     <div className="flex items-center gap-2">
                       <div className="bg-red-500/20 p-1.5 rounded-lg border border-red-500/40">
