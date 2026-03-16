@@ -6,9 +6,8 @@ const SERVICES = [
     title: "Secure VPS Hosting",
     description: "High-performance virtual private servers with built-in DDoS protection and 99.9% uptime for your critical applications.",
     icon: Server,
-    linkText: "View Pricing",
+    linkText: "View Details",
     href: "/services#vps",
-    pricing: "$49",
     features: ["NVMe SSD Storage", "DDoS Protection", "99.9% Uptime SLA"]
   },
   {
@@ -17,7 +16,6 @@ const SERVICES = [
     icon: Shield,
     linkText: "Learn More",
     href: "/services#soc",
-    pricing: "Custom",
     features: ["24/7 Monitoring", "Threat Intelligence", "Incident Response"]
   },
   {
@@ -26,7 +24,6 @@ const SERVICES = [
     icon: FlaskConical,
     linkText: "Book a Demo",
     href: "/services#lab",
-    pricing: "$29",
     features: ["Sandbox Environment", "Vuln Research Tools", "Isolated Network"]
   }
 ]
@@ -48,11 +45,6 @@ export function Services() {
           {SERVICES.map((service, index) => (
             <div key={index} className="service-plan group">
               <div className="inner">
-                <span className="pricing">
-                  <span>
-                    {service.pricing} <small>{service.pricing.includes('$') ? '/ m' : ''}</small>
-                  </span>
-                </span>
                 <p className="title">{service.title}</p>
                 <p className="info">{service.description}</p>
                 <ul className="features">
