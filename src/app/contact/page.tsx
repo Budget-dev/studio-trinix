@@ -1,6 +1,6 @@
 'use client';
 
-import { Mail, Phone, MapPin, Send, MessageSquare, Clock } from "lucide-react";
+import { Mail, Phone, MapPin, Send, MessageSquare, Clock, Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -25,48 +25,6 @@ export default function ContactPage() {
 
   return (
     <div className="min-h-screen bg-white">
-      {/* High-Visibility AI Styles */}
-      <style dangerouslySetInnerHTML={{ __html: `
-        .ai-wrapper {
-          --accent-1: #00CCFF;
-          --light-1: rgba(0, 204, 255, 0.4);
-          --duration: 4s;
-          position: relative;
-          display: flex;
-          justify-content: center;
-          align-items: center;
-          width: 100%;
-          height: 140px;
-        }
-        .ai-btn-core {
-          position: relative;
-          z-index: 10;
-          width: 240px;
-          height: 60px;
-          border-radius: 16px;
-          background-color: #0f172a;
-          color: #fff;
-          border: 2px solid #1e293b;
-          font-size: 14px;
-          font-weight: 700;
-          text-transform: uppercase;
-          letter-spacing: 0.2em;
-          cursor: pointer;
-          transition: all 0.5s ease;
-          box-shadow: 0 10px 40px -15px var(--light-1);
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          overflow: hidden;
-        }
-        .animating .ai-btn-core { border-color: var(--accent-1); box-shadow: 0 0 40px var(--light-1); animation: ai-pulse var(--duration) infinite; }
-        .animating .txt-1 { display: none; }
-        .animating .txt-2 { display: block; animation: ai-text-pulse 2s infinite; }
-        .txt-2 { display: none; }
-        @keyframes ai-pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.05); opacity: 0.9; } }
-        @keyframes ai-text-pulse { 0%, 100% { opacity: 1; text-shadow: 0 0 10px #00CCFF; } 50% { opacity: 0.5; text-shadow: 0 0 0px #00CCFF; } }
-      ` }} />
-
       {/* Hero Section */}
       <section className="bg-[#E6F7FF] py-28 relative overflow-hidden">
         <div className="container mx-auto px-4 text-center max-w-5xl animate-in fade-in slide-in-from-top-8 duration-1000">
@@ -152,11 +110,32 @@ export default function ContactPage() {
                       <Textarea placeholder="Describe your requirements..." className="min-h-[160px] border-slate-200 focus:border-[#00CCFF] rounded-xl resize-none text-lg p-6" required />
                     </div>
 
-                    {/* Animated Secure Link Button */}
-                    <div className={`ai-wrapper ${isSubmitting ? 'animating' : ''} pt-6`}>
-                      <button type="submit" className="ai-btn-core" disabled={isSubmitting}>
-                        <span className="txt-1">Establish Link</span>
-                        <span className="txt-2">Establishing...</span>
+                    <div className="pt-6">
+                      <button 
+                        type="submit" 
+                        disabled={isSubmitting}
+                        className="group relative w-full px-10 py-5 rounded-xl bg-black text-cyan-400 font-bold tracking-widest uppercase text-sm border border-cyan-500/50 hover:border-cyan-500 transition-all duration-300 ease-in-out hover:text-cyan-300 shadow-[0_0_20px_rgba(34,211,238,0.25)] hover:shadow-[0_0_35px_rgba(34,211,238,0.45)] active:translate-y-1 active:shadow-[0_0_15px_rgba(34,211,238,0.45)] active:scale-[0.98] disabled:opacity-70 disabled:cursor-not-allowed"
+                      >
+                        <span className="flex items-center justify-center gap-3 relative z-10">
+                          {isSubmitting ? (
+                            <>
+                              <Loader2 className="w-5 h-5 animate-spin" />
+                              Establishing...
+                            </>
+                          ) : (
+                            <>
+                              <svg fill="currentColor" viewBox="0 0 24 24" className="w-5 h-5 transition-transform duration-300 group-hover:scale-125">
+                                <path d="M13 10V3L4 14h7v7l9-11h-7z" />
+                              </svg>
+                              Establish Link
+                              <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4 transition-all duration-300 group-hover:-rotate-45 group-hover:scale-150">
+                                <path d="M12 2v20m0-20L4 12m8-10l8 10" />
+                              </svg>
+                            </>
+                          )}
+                        </span>
+                        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-cyan-600/25 to-blue-600/25 opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl rounded-md" />
+                        <div className="absolute -inset-1 -z-10 bg-gradient-to-r from-cyan-600 to-blue-600 opacity-20 group-hover:opacity-30 blur-xl rounded-md transition-all duration-300 group-hover:blur-2xl" />
                       </button>
                     </div>
                   </form>
