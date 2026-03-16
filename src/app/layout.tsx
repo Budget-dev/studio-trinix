@@ -7,6 +7,14 @@ import { SplashScreenProvider } from '@/components/layout/SplashScreenProvider';
 export const metadata: Metadata = {
   title: 'Trinix CyberAcademy | Mastering Digital Security',
   description: 'Elite cybersecurity education for modern tech professionals.',
+  icons: {
+    icon: [
+      {
+        url: '/icon.svg',
+        type: 'image/svg+xml',
+      },
+    ],
+  },
 };
 
 export default function RootLayout({
