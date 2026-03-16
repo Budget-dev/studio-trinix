@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { Shield } from "lucide-react"
 
 export function Footer() {
   return (
@@ -7,17 +8,17 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-8">
           {/* Brand Info */}
           <div className="md:col-span-5 space-y-6">
-            <Link href="/" className="flex items-center gap-2">
-              <div className="bg-[#00CCFF] w-6 h-6 rounded-sm flex items-center justify-center">
-                <span className="text-white font-bold text-sm">T</span>
+            <Link href="/" className="flex items-center gap-2 group">
+              <div className="bg-[#00CCFF] w-8 h-8 rounded-lg flex items-center justify-center shadow-lg shadow-[#00CCFF]/20 group-hover:scale-110 transition-transform">
+                <Shield className="text-white w-5 h-5 fill-white/20" />
               </div>
               <div className="flex items-center gap-1 leading-none">
                 <span className="font-headline text-sm font-bold text-[#1A1A1A]">TRINIX</span>
                 <span className="font-headline text-sm font-bold text-[#00CCFF]">GLOBAL</span>
               </div>
             </Link>
-            <p className="text-slate-500 text-sm leading-relaxed max-w-sm">
-              Empowering the next generation of cybersecurity experts and building a resilient digital world.
+            <p className="text-slate-500 text-sm leading-relaxed max-sm:text-justify max-w-sm">
+              Empowering the next generation of cybersecurity experts and building a resilient digital world through expert training and mission-critical infrastructure.
             </p>
           </div>
 
@@ -28,7 +29,7 @@ export function Footer() {
               <li><Link href="/about" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Our Story</Link></li>
               <li><Link href="/about" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Our Mission</Link></li>
               <li><Link href="/courses" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Trainings</Link></li>
-              <li><Link href="#" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Careers</Link></li>
+              <li><Link href="/contact" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Careers</Link></li>
             </ul>
           </div>
 

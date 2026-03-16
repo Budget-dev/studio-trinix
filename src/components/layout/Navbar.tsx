@@ -1,7 +1,7 @@
 "use client"
 
 import Link from "next/link"
-import { Menu, ChevronDown, ChevronRight } from "lucide-react"
+import { Menu, ChevronDown, Shield } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import {
   DropdownMenu,
@@ -75,9 +75,9 @@ export function Navbar() {
   return (
     <header className="w-full bg-white border-b sticky top-0 z-50">
       <div className="container mx-auto px-4 h-14 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-2 shrink-0">
-          <div className="bg-[#00CCFF] w-6 h-6 rounded-sm flex items-center justify-center">
-            <span className="text-white font-bold text-base">T</span>
+        <Link href="/" className="flex items-center gap-2 shrink-0 group">
+          <div className="bg-[#00CCFF] w-8 h-8 rounded-lg flex items-center justify-center shadow-lg shadow-[#00CCFF]/20 group-hover:scale-110 transition-transform">
+            <Shield className="text-white w-5 h-5 fill-white/20" />
           </div>
           <div className="flex items-center gap-1 leading-none">
             <span className="font-headline text-sm font-bold text-[#1A1A1A]">TRINIX</span>
