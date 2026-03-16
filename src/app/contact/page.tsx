@@ -6,6 +6,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Card, CardContent } from "@/components/ui/card";
 import { useState } from "react";
+import Image from "next/image";
 
 export default function ContactPage() {
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -25,20 +26,27 @@ export default function ContactPage() {
 
   return (
     <div className="min-h-screen bg-white">
-      {/* Hero Section */}
-      <section className="bg-[#E6F7FF] py-28 relative overflow-hidden">
-        <div className="container mx-auto px-4 text-center max-w-5xl animate-in fade-in slide-in-from-top-8 duration-1000">
-          <h1 className="font-headline text-5xl md:text-7xl font-bold text-[#0F172A] mb-10 tracking-tighter">
+      {/* Hero Section with Banner */}
+      <section className="relative h-[400px] md:h-[500px] flex items-center justify-center overflow-hidden">
+        <Image 
+          src="https://ramsinfosolutions.com/wp-content/uploads/2025/09/contact.avif" 
+          alt="Contact Trinix Global" 
+          fill 
+          className="object-cover brightness-[0.4]"
+          priority
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#0F172A]/40 to-[#0F172A]/80" />
+        <div className="container relative z-10 mx-auto px-4 text-center max-w-5xl animate-in fade-in zoom-in-95 duration-1000">
+          <h1 className="font-headline text-5xl md:text-8xl font-bold text-white mb-6 tracking-tighter">
             ESTABLISH <span className="text-[#00CCFF]">CONTACT</span>
           </h1>
-          <p className="text-[#64748B] text-lg md:text-xl max-w-2xl mx-auto font-medium leading-relaxed">
-            Ready to fortify your future? Our elite security team is standing by to help you navigate the modern cyber landscape.
+          <p className="text-slate-300 text-lg md:text-xl max-w-2xl mx-auto font-medium leading-relaxed uppercase tracking-[0.2em] text-sm">
+            Fortifying Communications via Encrypted Channels
           </p>
         </div>
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,204,255,0.05),transparent)] pointer-events-none" />
       </section>
 
-      <section className="py-32">
+      <section className="py-24 md:py-32">
         <div className="container mx-auto px-4 max-w-7xl">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-24">
             {/* Contact Info */}
@@ -79,7 +87,7 @@ export default function ContactPage() {
               </div>
             </div>
 
-            {/* Contact Form */}
+            {/* Contact Form with Custom Cyber Pro Button */}
             <div className="animate-in fade-in slide-in-from-right-12 duration-1000">
               <Card className="border-none shadow-2xl shadow-blue-900/10 rounded-[3rem] overflow-hidden">
                 <CardContent className="p-12 md:p-16">
@@ -114,20 +122,20 @@ export default function ContactPage() {
                       <button 
                         type="submit" 
                         disabled={isSubmitting}
-                        className="group relative w-full px-10 py-5 rounded-xl bg-black text-cyan-400 font-bold tracking-widest uppercase text-sm border border-cyan-500/50 hover:border-cyan-500 transition-all duration-300 ease-in-out hover:text-cyan-300 shadow-[0_0_20px_rgba(34,211,238,0.25)] hover:shadow-[0_0_35px_rgba(34,211,238,0.45)] active:translate-y-1 active:shadow-[0_0_15px_rgba(34,211,238,0.45)] active:scale-[0.98] disabled:opacity-70 disabled:cursor-not-allowed"
+                        className="group relative w-full px-10 py-6 rounded-2xl bg-black text-cyan-400 font-bold tracking-widest uppercase text-sm border border-cyan-500/50 hover:border-cyan-500 transition-all duration-300 ease-in-out hover:text-cyan-300 shadow-[0_0_20px_rgba(34,211,238,0.25)] hover:shadow-[0_0_35px_rgba(34,211,238,0.45)] active:translate-y-1 active:shadow-[0_0_15px_rgba(34,211,238,0.45)] active:scale-[0.98] disabled:opacity-70 disabled:cursor-not-allowed"
                       >
                         <span className="flex items-center justify-center gap-3 relative z-10">
                           {isSubmitting ? (
                             <>
                               <Loader2 className="w-5 h-5 animate-spin" />
-                              Establishing...
+                              ESTABLISHING LINK...
                             </>
                           ) : (
                             <>
                               <svg fill="currentColor" viewBox="0 0 24 24" className="w-5 h-5 transition-transform duration-300 group-hover:scale-125">
                                 <path d="M13 10V3L4 14h7v7l9-11h-7z" />
                               </svg>
-                              Establish Link
+                              Establish Secure Link
                               <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4 transition-all duration-300 group-hover:-rotate-45 group-hover:scale-150">
                                 <path d="M12 2v20m0-20L4 12m8-10l8 10" />
                               </svg>
