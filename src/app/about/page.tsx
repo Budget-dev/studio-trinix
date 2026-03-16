@@ -7,15 +7,14 @@ import Link from "next/link";
 
 export default function AboutPage() {
   const logos = [
-    { name: "Flipkart", url: "https://placehold.co/120x40/ffffff/003366?text=Flipkart" },
-    { name: "Amazon", url: "https://placehold.co/120x40/ffffff/003366?text=Amazon" },
-    { name: "Deloitte", url: "https://placehold.co/120x40/ffffff/003366?text=Deloitte" },
-    { name: "Bajaj", url: "https://placehold.co/120x40/ffffff/003366?text=Bajaj" },
-    { name: "Airbnb", url: "https://placehold.co/120x40/ffffff/003366?text=Airbnb" },
-    { name: "Adobe", url: "https://placehold.co/120x40/ffffff/003366?text=Adobe" },
-    { name: "Accenture", url: "https://placehold.co/120x40/ffffff/003366?text=Accenture" },
-    { name: "Zoho", url: "https://placehold.co/120x40/ffffff/003366?text=Zoho" },
+    "https://ramsinfosolutions.com/wp-content/uploads/2025/09/19.avif",
+    "https://ramsinfosolutions.com/wp-content/uploads/2025/09/5.avif",
+    "https://ramsinfosolutions.com/wp-content/uploads/2025/09/2.avif",
+    "https://ramsinfosolutions.com/wp-content/uploads/2025/09/1.avif",
   ];
+
+  // Duplicate logos for seamless infinite scroll
+  const scrollingLogos = [...logos, ...logos, ...logos, ...logos];
 
   return (
     <div className="min-h-screen bg-white">
@@ -137,25 +136,26 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Logo Bar */}
-      <section className="py-12 bg-white border-b border-slate-100">
-        <div className="container mx-auto px-4">
-          <div className="bg-white rounded-2xl shadow-[0_10px_50px_rgba(0,0,0,0.05)] p-8 flex flex-col md:flex-row items-center gap-8 md:gap-12">
-            <p className="font-headline font-bold text-[#0F172A] text-sm whitespace-nowrap uppercase tracking-wider">
-              Students at Top Companies
-            </p>
-            <div className="flex flex-wrap justify-center items-center gap-8 md:gap-12 flex-grow grayscale opacity-70">
-              {logos.map((logo, idx) => (
+      {/* Scrolling Logo Bar */}
+      <section className="py-16 bg-white border-b border-slate-100 overflow-hidden">
+        <div className="container mx-auto px-4 mb-10">
+          <p className="font-headline font-bold text-[#0F172A] text-sm text-center uppercase tracking-[0.2em]">
+            Students Placed at Top Companies
+          </p>
+        </div>
+        
+        <div className="relative flex overflow-hidden group">
+          <div className="flex space-x-16 animate-infinite-scroll py-4 items-center">
+            {scrollingLogos.map((logo, idx) => (
+              <div key={idx} className="flex-shrink-0 w-[180px] h-12 relative">
                 <Image 
-                  key={idx} 
-                  src={logo.url} 
-                  alt={logo.name} 
-                  width={100} 
-                  height={30} 
-                  className="object-contain"
+                  src={logo} 
+                  alt={`Partner Logo ${idx}`} 
+                  fill 
+                  className="object-contain transition-all duration-300"
                 />
-              ))}
-            </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>

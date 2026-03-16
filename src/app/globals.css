@@ -42,6 +42,15 @@
 }
 
 @layer components {
+  /* Infinite Scroll for Logos */
+  @keyframes infinite-scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  .animate-infinite-scroll {
+    animation: infinite-scroll 30s linear infinite;
+  }
+
   /* Splash Loader Specific Styles */
   .loader-svg-frame {
     position: relative;
@@ -441,4 +450,9 @@
   .animate-shine:hover::before {
     animation: shine 1.5s ease-out infinite;
   }
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
 }
