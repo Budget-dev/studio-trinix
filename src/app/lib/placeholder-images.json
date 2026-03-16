@@ -1,4 +1,3 @@
-
 {
   "placeholderImages": [
     {
@@ -10,19 +9,19 @@
     {
       "id": "course-ethical-hacking",
       "description": "Ethical Hacking course thumbnail",
-      "imageUrl": "https://picsum.photos/seed/hack/600/400",
+      "imageUrl": "https://ramsinfosolutions.com/wp-content/uploads/2025/09/SOC-Analyst-training.jpg",
       "imageHint": "hacker typing"
     },
     {
       "id": "course-network-security",
       "description": "Network Security course thumbnail",
-      "imageUrl": "https://picsum.photos/seed/net/600/400",
+      "imageUrl": "https://ramsinfosolutions.com/wp-content/uploads/2025/09/SOC-Analyst.avif",
       "imageHint": "server security"
     },
     {
       "id": "course-cloud-security",
       "description": "Cloud Security course thumbnail",
-      "imageUrl": "https://picsum.photos/seed/cloud/600/400",
+      "imageUrl": "https://ramsinfosolutions.com/wp-content/uploads/2025/09/ai-cybersecurity.jpg",
       "imageHint": "cloud computing"
     },
     {

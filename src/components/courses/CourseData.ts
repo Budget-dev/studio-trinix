@@ -19,7 +19,7 @@ export const COURSES: Course[] = [
     instructor: 'Dr. Sarah Vance',
     level: 'Beginner',
     duration: '12 Weeks',
-    thumbnail: 'https://picsum.photos/seed/hackmastery/600/400',
+    thumbnail: 'https://ramsinfosolutions.com/wp-content/uploads/2025/09/SOC-Analyst-training.jpg',
     category: 'Offensive Security',
   },
   {
@@ -29,7 +29,7 @@ export const COURSES: Course[] = [
     instructor: 'Mark Thompson',
     level: 'Intermediate',
     duration: '10 Weeks',
-    thumbnail: 'https://picsum.photos/seed/netarch/600/400',
+    thumbnail: 'https://ramsinfosolutions.com/wp-content/uploads/2025/09/SOC-Analyst.avif',
     category: 'Defensive Security',
   },
   {
@@ -39,7 +39,7 @@ export const COURSES: Course[] = [
     instructor: 'Elena Rodriguez',
     level: 'Advanced',
     duration: '8 Weeks',
-    thumbnail: 'https://picsum.photos/seed/cloudassoc/600/400',
+    thumbnail: 'https://ramsinfosolutions.com/wp-content/uploads/2025/09/ai-cybersecurity.jpg',
     category: 'Cloud Security',
   },
   {
@@ -49,7 +49,7 @@ export const COURSES: Course[] = [
     instructor: 'Sarah Vance',
     level: 'Intermediate',
     duration: '14 Weeks',
-    thumbnail: 'https://picsum.photos/seed/incpro/600/400',
+    thumbnail: 'https://ramsinfosolutions.com/wp-content/uploads/2025/09/slider_bg2-1.jpg',
     category: 'Digital Forensics',
   }
 ];
