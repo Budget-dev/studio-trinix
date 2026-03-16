@@ -1,7 +1,7 @@
 import Link from "next/link"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
-import { ArrowRight } from "lucide-react"
+import { ArrowRight, ShieldCheck, Activity, Lock } from "lucide-react"
 
 export function Hero() {
   return (
@@ -39,7 +39,7 @@ export function Hero() {
               </h1>
             </div>
             
-            <p className="text-base md:text-xl text-slate-300 leading-relaxed max-w-lg font-medium mx-auto lg:mx-0">
+            <p className="text-base md:text-xl text-slate-300 leading-relaxed max-lg:mx-auto max-w-lg font-medium">
               Empowering organizations and individuals with state-of-the-art cybersecurity solutions, specialized cloud infrastructure, and world-class training.
             </p>
             
@@ -84,6 +84,52 @@ export function Hero() {
                   priority
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/40 to-transparent" />
+                
+                {/* Floating UI Elements */}
+                <div className="absolute top-6 left-6 animate-in fade-in slide-in-from-left-4 duration-700 delay-300">
+                  <div className="bg-black/60 backdrop-blur-md border border-[#00CCFF]/30 p-3 rounded-xl shadow-xl">
+                    <div className="flex items-center gap-2">
+                      <div className="bg-[#00CCFF] p-1.5 rounded-lg">
+                        <ShieldCheck className="w-4 h-4 text-white" />
+                      </div>
+                      <div>
+                        <p className="text-[8px] font-bold text-slate-400 uppercase tracking-widest leading-none mb-1">Status</p>
+                        <p className="text-[10px] font-bold text-white leading-none">SYSTEM SECURE</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="absolute top-1/2 -right-4 -translate-y-1/2 animate-in fade-in slide-in-from-right-4 duration-700 delay-500">
+                  <div className="bg-black/60 backdrop-blur-md border border-red-500/30 p-3 rounded-xl shadow-xl">
+                    <div className="flex items-center gap-2">
+                      <div className="bg-red-500/20 p-1.5 rounded-lg border border-red-500/40">
+                        <Activity className="w-4 h-4 text-red-500 animate-pulse" />
+                      </div>
+                      <div>
+                        <p className="text-[8px] font-bold text-slate-400 uppercase tracking-widest leading-none mb-1">Live Threat</p>
+                        <p className="text-[10px] font-bold text-white leading-none">0 ATTACKS DETECTED</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="absolute bottom-10 left-1/2 -translate-x-1/2 w-[85%] animate-in fade-in slide-in-from-bottom-4 duration-700 delay-700">
+                  <div className="bg-[#00CCFF]/10 backdrop-blur-md border border-[#00CCFF]/20 p-4 rounded-2xl shadow-2xl flex items-center justify-between">
+                    <div className="flex items-center gap-3">
+                      <div className="bg-[#00CCFF] w-8 h-8 rounded-full flex items-center justify-center shadow-lg shadow-[#00CCFF]/40">
+                        <Lock className="w-4 h-4 text-white" />
+                      </div>
+                      <div>
+                        <p className="text-[10px] font-bold text-white uppercase tracking-widest leading-none">Encryption Active</p>
+                        <p className="text-[8px] font-medium text-slate-300 mt-1">256-BIT QUANTUM SHIELD</p>
+                      </div>
+                    </div>
+                    <div className="h-1.5 w-16 bg-white/10 rounded-full overflow-hidden">
+                      <div className="h-full bg-[#00CCFF] w-[75%] animate-pulse" />
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
