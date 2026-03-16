@@ -42,6 +42,61 @@
 }
 
 @layer components {
+  /* Splash Loader Specific Styles */
+  .loader-svg-frame {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    transform-style: preserve-3d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .loader-svg-frame svg {
+    position: absolute;
+    transition: .5s;
+    z-index: calc(1 - (0.2 * var(--j)));
+    transform-origin: center;
+    width: 344px;
+    height: 344px;
+    fill: none;
+  }
+
+  .loader-svg-frame svg #center {
+    transition: .5s;
+    transform-origin: center;
+  }
+
+  .loader-out2 {
+    animation: rotate16 7s ease-in-out infinite alternate;
+    transform-origin: center;
+  }
+
+  .loader-out3 {
+    animation: rotate16 3s ease-in-out infinite alternate;
+    transform-origin: center;
+    stroke: #ff0;
+  }
+
+  .loader-inner3,
+  .loader-inner1 {
+    animation: rotate16 4s ease-in-out infinite alternate;
+    transform-origin: center;
+  }
+
+  .loader-center1 {
+    fill: #ff0;
+    animation: rotate16 2s ease-in-out infinite alternate;
+    transform-origin: center;
+  }
+
+  @keyframes rotate16 {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
   /* Service Plan Card Styles */
   .service-plan {
     @apply rounded-2xl bg-white p-2.5 transition-all duration-300;
@@ -350,8 +405,8 @@
     15% { text-shadow: 0.05em 0 0 #ff00ff, -0.03em -0.04em 0 #ffff00, 0.025em 0.04em 0 #00ffff; }
     16% { text-shadow: -0.05em -0.025em 0 #ff00ff, 0.025em 0.035em 0 #ffff00, -0.05em -0.05em 0 #00ffff; }
     49% { text-shadow: -0.05em -0.025em 0 #ff00ff, 0.025em 0.035em 0 #ffff00, -0.05em -0.05em 0 #00ffff; }
-    50% { text-shadow: 0.05em 0.035em 0 #ff00ff, 0.03em 0 0 #ffff00, 0 -0.04em 0 #00ffff; }
-    99% { text-shadow: 0.05em 0.035em 0 #ff00ff, 0.03em 0 0 #ffff00, 0 -0.04em 0 #00ffff; }
+    50% { text-shadow: 0.05em 0 0.035em 0 #ff00ff, 0.03em 0 0 #ffff00, 0 -0.04em 0 #00ffff; }
+    99% { text-shadow: 0.05em 0 0.035em 0 #ff00ff, 0.03em 0 0 #ffff00, 0 -0.04em 0 #00ffff; }
     100% { text-shadow: -0.05em 0 0 #ff00ff, -0.025em -0.04em 0 #ffff00, -0.04em -0.025em 0 #00ffff; }
   }
 
