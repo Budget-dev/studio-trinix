@@ -111,7 +111,7 @@ export function Navbar() {
                     </div>
                   ))}
                   <div className="col-span-3 pt-6 mt-4 border-t border-slate-100">
-                    <Link href="/contact" className="flex items-center justify-between px-6 py-4 bg-slate-50 hover:bg-[#00CCFF] rounded-2xl transition-all group/all">
+                    <Link href="/contact" className="flex items-center justify-between px-6 py-4 bg-slate-50 hover:bg-[#0F172A] rounded-2xl transition-all group/all">
                       <span className="text-xs font-black uppercase tracking-widest text-slate-600 group-hover/all:text-white">Inquire for Enrollment Details</span>
                       <div className="bg-white/20 p-1.5 rounded-full group-hover/all:translate-x-2 transition-transform">
                         <ArrowRight className="w-5 h-5 text-[#00CCFF] group-hover/all:text-white" />
@@ -127,8 +127,8 @@ export function Navbar() {
                 </DropdownMenuTrigger>
                 <DropdownMenuContent align="start" className="w-80 p-3 mt-4 shadow-2xl border-[#00CCFF]/10 rounded-2xl">
                   {item.subItems.map((subItem) => (
-                    <DropdownMenuItem key={subItem.name} asChild className="p-0 mb-1 last:mb-0">
-                      <Link href={subItem.href} className="flex items-start gap-4 p-4 rounded-xl hover:bg-slate-50 transition-all group/item cursor-pointer">
+                    <DropdownMenuItem key={subItem.name} asChild className="p-0 mb-1 last:mb-0 focus:bg-slate-50">
+                      <Link href={subItem.href} className="flex items-start gap-4 p-4 rounded-xl transition-all group/item cursor-pointer">
                         <div className="bg-[#E6F7FF] p-2.5 rounded-xl group-hover/item:bg-[#00CCFF] transition-colors">
                           <subItem.icon className="w-5 h-5 text-[#00CCFF] group-hover/item:text-white" />
                         </div>
