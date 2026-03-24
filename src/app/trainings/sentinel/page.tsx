@@ -3,17 +3,18 @@
 import Image from "next/image";
 import { 
   ShieldCheck, 
-  Users, 
   Target, 
-  CreditCard, 
-  PlayCircle, 
-  FileCode2, 
-  Lightbulb, 
-  UserPlus,
   CheckCircle2,
-  ArrowRight
+  ArrowRight,
+  Cloud,
+  Search,
+  Activity,
+  Cpu,
+  BarChart,
+  Loader2,
+  Zap,
+  Globe
 } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import {
   Table,
   TableBody,
@@ -41,59 +42,171 @@ export default function SentinelPage() {
       const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
       window.open(url, '_blank');
       setIsSubmitting(false);
-    }, 4000);
+    }, 2500);
   };
 
   const curriculum = [
-    { id: "item-1", title: "Cloud Native SIEM", content: "Introduction to Azure Sentinel architecture and Log Analytics Workspaces." },
-    { id: "item-2", title: "KQL (Kusto Query Language)", content: "Mastering the engine behind Azure Monitor and Sentinel for data investigation." },
-    { id: "item-3", title: "Data Connectors", content: "Onboarding Microsoft 365, Azure AD, AWS, and on-premise logs via Syslog/CEF." },
-    { id: "item-4", title: "Workbooks & Hunting", content: "Building interactive visual reports and proactive threat hunting queries." },
-    { id: "item-5", title: "Automation with Logic Apps", content: "Building SOAR playbooks to automate incident response." },
+    { id: "item-1", title: "Module 1: Cloud-Native SIEM Architecture", content: "Introduction to Azure Sentinel. Learn how to architect a scalable SIEM solution in the cloud. Master Log Analytics Workspaces, data retention policies, and the difference between multi-tenant and single-tenant deployments." },
+    { id: "item-2", title: "Module 2: Mastering KQL (Kusto Query Language)", content: "The engine behind Microsoft's security stack. Learn to write powerful KQL queries to hunt for threats across billions of logs. Master 'summarize', 'project', 'join', and 'make-series' for time-series analysis." },
+    { id: "item-3", title: "Module 3: Data Connectors & Onboarding", content: "Mastering ingestion. Learn to configure 1-click connectors for Microsoft 365, Azure AD, and Defender. Move into advanced ingestion: Syslog via CEF, AWS CloudWatch integration, and custom API-based ingestion." },
+    { id: "item-4", title: "Module 4: Analytics Rules & Threat Hunting", content: "Building the detection engine. Learn to write custom analytics rules based on the MITRE ATT&CK framework. Master the proactive threat hunting dashboard and use built-in Jupyter Notebooks for deep forensic analysis." },
+    { id: "item-5", title: "Module 5: Automation with SOAR & Logic Apps", content: "Reducing the workload. Learn to build automated incident response playbooks using Azure Logic Apps. Master automated containment, IP blocking, and automated ticketing integrations." },
+    { id: "item-6", title: "Module 6: Sentinel Workbooks & Visualization", content: "The art of visibility. Build high-end interactive visual reports using Azure Monitor Workbooks. Learn to visualize data from multiple workspaces and create real-time SOC monitoring boards." },
+  ];
+
+  const features = [
+    { title: "Azure Cloud Sandbox", desc: "Get full access to a live Microsoft Azure environment with Sentinel pre-configured for 100% cloud-native labs.", icon: Cloud },
+    { title: "KQL Hunting Focus", desc: "Dedicated sessions focusing exclusively on Kusto Query Language, the most valuable skill in the modern Microsoft security ecosystem.", icon: Search },
+    { title: "SOAR Automation", desc: "Learn to build professional Logic App playbooks that automate the containment of threats without human intervention.", icon: Activity },
+    { title: "M365 Integration", desc: "Master the deep integration between Sentinel and the entire Microsoft 365 / Defender for Cloud ecosystem.", icon: Globe },
   ];
 
   return (
     <div className="min-h-screen bg-white">
-      <section className="relative h-[400px] flex items-center justify-center overflow-hidden">
-        <Image src="https://ramsinfosolutions.com/wp-content/uploads/2025/09/SOC-Analyst.avif" alt="Microsoft Sentinel" fill className="object-cover brightness-[0.4]" />
-        <h1 className="relative z-10 font-headline text-4xl md:text-5xl text-white font-bold">Microsoft Sentinel Cloud SIEM</h1>
+      {/* Hero Section */}
+      <section className="relative h-[450px] md:h-[650px] flex items-center justify-center overflow-hidden">
+        <Image 
+          src="https://ramsinfosolutions.com/wp-content/uploads/2025/09/SOC-Analyst.avif"
+          alt="Microsoft Sentinel Cloud SIEM"
+          fill
+          className="object-cover brightness-[0.3]"
+          priority
+        />
+        <div className="container relative z-10 text-center animate-in fade-in zoom-in-95 duration-1000">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#00CCFF]/10 border border-[#00CCFF]/20 text-[10px] font-bold text-[#00CCFF] uppercase tracking-[0.2em] mb-8">
+            <Cloud className="w-3 h-3" /> Cloud-Native Defense Track
+          </div>
+          <h1 className="font-headline text-5xl md:text-8xl font-bold text-white tracking-tighter mb-6 leading-none">
+            MS <span className="text-[#00CCFF]">SENTINEL</span>
+          </h1>
+          <p className="text-slate-300 font-bold uppercase tracking-[0.4em] text-xs md:text-sm max-w-2xl mx-auto leading-relaxed">
+            Scalable, Cloud-Native Intelligence for Next-Gen Defenders
+          </p>
+        </div>
       </section>
 
-      <section className="py-20 bg-slate-50">
-        <div className="container mx-auto px-4 max-w-6xl grid grid-cols-1 lg:grid-cols-2 gap-12">
-          <div className="bg-[#0F172A] rounded-2xl overflow-hidden shadow-2xl">
-            <Table>
-              <TableHeader className="bg-[#003366]"><TableRow><TableHead className="text-white">Training Category</TableHead><TableHead className="text-white">Details</TableHead></TableRow></TableHeader>
-              <TableBody>
-                <TableRow><TableCell className="text-slate-300">Technology</TableCell><TableCell className="text-[#00CCFF] font-bold">Microsoft Sentinel</TableCell></TableRow>
-                <TableRow><TableCell className="text-slate-300">Platform</TableCell><TableCell className="text-[#00CCFF] font-bold">Azure Cloud Native</TableCell></TableRow>
-                <TableRow><TableCell className="text-slate-300">Hands-on</TableCell><TableCell className="text-[#00CCFF] font-bold">100% Cloud Sandbox</TableCell></TableRow>
-              </TableBody>
-            </Table>
-          </div>
-          <div className="relative aspect-video rounded-3xl overflow-hidden">
-            <Image src="https://ramsinfosolutions.com/wp-content/uploads/2025/09/SOC-Analyst-training.jpg" alt="Sentinel Labs" fill className="object-cover" />
+      {/* Intro Section */}
+      <section className="py-24 bg-white">
+        <div className="container mx-auto px-4 max-w-5xl">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div className="space-y-8">
+              <h2 className="font-headline text-3xl md:text-4xl font-bold text-[#0F172A] leading-tight">
+                Secure Your Cloud <span className="text-[#00CCFF]">Future</span>
+              </h2>
+              <p className="text-[#64748B] text-lg leading-relaxed font-medium">
+                Microsoft Sentinel is the future of SIEM. As organizations migrate to the cloud, the demand for Sentinel specialists has exploded. Our program is designed to give you the KQL expertise and architectural knowledge to lead cloud-native security operations.
+              </p>
+              <div className="flex flex-col gap-4">
+                {[
+                  "Master Kusto Query Language (KQL)",
+                  "Build SOAR Automation Playbooks",
+                  "Architect Multi-Cloud SIEM Solutions",
+                  "Design Interactive Security Workbooks"
+                ].map((item, i) => (
+                  <div key={i} className="flex items-center gap-3 text-[#0F172A] font-bold text-sm">
+                    <div className="bg-[#00CCFF]/10 p-1 rounded-full">
+                      <CheckCircle2 className="w-4 h-4 text-[#00CCFF]" />
+                    </div>
+                    {item}
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div className="bg-[#0F172A] rounded-[2.5rem] p-8 md:p-12 shadow-2xl border border-white/5 relative overflow-hidden">
+              <div className="relative z-10">
+                <h3 className="font-headline text-white text-2xl font-bold mb-8">Program Specs</h3>
+                <Table>
+                  <TableBody>
+                    {[
+                      { k: "Technology", v: "Microsoft Sentinel" },
+                      { k: "Platform", v: "Azure Cloud Native" },
+                      { k: "Hands-on", v: "100% Cloud Sandbox" },
+                      { k: "Duration", v: "6 Weeks Intense" },
+                      { k: "Certification", v: "Trinix Sentinel Specialist" }
+                    ].map((row, i) => (
+                      <TableRow key={i} className="border-b border-white/5 hover:bg-white/5 transition-colors">
+                        <TableCell className="text-slate-400 font-medium text-sm py-5 px-0">{row.k}</TableCell>
+                        <TableCell className="text-[#00CCFF] font-bold text-sm py-5 px-0 text-right">{row.v}</TableCell>
+                      </TableRow>
+                    ))}
+                  </TableBody>
+                </Table>
+              </div>
+              <div className="absolute top-0 right-0 w-32 h-32 bg-[#00CCFF]/5 rounded-full blur-3xl" />
+            </div>
           </div>
         </div>
       </section>
 
-      <section className="py-24 max-w-4xl mx-auto px-4">
-        <h2 className="text-center font-headline text-3xl font-bold mb-12">Sentinel Mastery Path</h2>
-        <Accordion type="single" collapsible className="space-y-4">
-          {curriculum.map((item) => (
-            <AccordionItem key={item.id} value={item.id} className="bg-white rounded-xl border px-6 py-1"><AccordionTrigger className="font-bold text-[#0F172A]">{item.title}</AccordionTrigger><AccordionContent>{item.content}</AccordionContent></AccordionItem>
-          ))}
-        </Accordion>
+      {/* Features */}
+      <section className="py-24 bg-slate-50">
+        <div className="container mx-auto px-4 max-w-7xl">
+          <div className="text-center mb-20">
+            <h2 className="font-headline text-3xl md:text-5xl font-bold text-[#0F172A] mb-6">Cloud-Native Excellence</h2>
+            <div className="w-24 h-1.5 bg-[#00CCFF] mx-auto rounded-full" />
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {features.map((feature, idx) => (
+              <div key={idx} className="bg-white p-10 rounded-[2.5rem] shadow-sm border border-slate-100 hover:shadow-xl hover:border-[#00CCFF]/30 transition-all duration-500 group flex flex-col items-center text-center">
+                <div className="bg-[#E6F7FF] p-5 rounded-2xl mb-8 group-hover:bg-[#00CCFF] transition-colors duration-500">
+                  <feature.icon className="w-8 h-8 text-[#00CCFF] group-hover:text-white" />
+                </div>
+                <h3 className="font-headline text-xl font-bold text-[#0F172A] mb-4">{feature.title}</h3>
+                <p className="text-slate-500 text-sm leading-relaxed font-medium">{feature.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
       </section>
 
-      <section className="bg-[#0F172A] py-16 text-center">
-        <style dangerouslySetInnerHTML={{ __html: `.ai-wrapper { --accent-1: #00CCFF; --light-1: rgba(0, 204, 255, 0.4); --duration: 4s; position: relative; display: flex; justify-content: center; height: 140px; } .ai-btn-core { z-index: 10; width: 220px; height: 56px; border-radius: 14px; background: #0f172a; color: #fff; border: 2px solid #1e293b; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; overflow: hidden; } .animating .ai-btn-core { border-color: #00CCFF; animation: ai-pulse 4s infinite; } .animating .txt-1 { display: none; } .animating .txt-2 { display: block; } .txt-2 { display: none; }` }} />
-        <h2 className="text-white font-headline text-3xl mb-8">Secure Your Cloud Future</h2>
-        <div className={`ai-wrapper ${isSubmitting ? 'animating' : ''}`}>
-          <button onClick={handleApplyNow} className="ai-btn-core">
-            <span className="txt-1">Start Training</span>
-            <span className="txt-2">Thinking...</span>
-          </button>
+      {/* Syllabus */}
+      <section className="py-24 bg-white">
+        <div className="container mx-auto px-4 max-w-4xl">
+          <h2 className="font-headline text-3xl md:text-4xl font-bold text-[#0F172A] text-center mb-16">The Sentinel Mastery Syllabus</h2>
+          <Accordion type="single" collapsible className="space-y-6">
+            {curriculum.map((item, idx) => (
+              <AccordionItem key={item.id} value={item.id} className="bg-slate-50 rounded-[2rem] border-none px-8 md:px-12 py-4 shadow-sm hover:shadow-md transition-all">
+                <AccordionTrigger className="font-headline font-bold text-[#0F172A] hover:no-underline text-lg md:text-xl text-left">
+                  {item.title}
+                </AccordionTrigger>
+                <AccordionContent className="text-[#64748B] text-base md:text-lg leading-relaxed pb-8 pt-2 font-medium">
+                  {item.content}
+                </AccordionContent>
+              </AccordionItem>
+            ))}
+          </Accordion>
+        </div>
+      </section>
+
+      {/* CTA Footer Section */}
+      <section className="bg-[#0F172A] py-24 relative overflow-hidden">
+        <div className="container mx-auto px-4 relative z-10 text-center">
+          <h2 className="font-headline text-4xl md:text-6xl font-bold text-white mb-6">Start Training in the Cloud</h2>
+          <p className="text-slate-400 text-lg md:text-xl mb-12 max-w-2xl mx-auto font-medium">Secure your spot in the future of security operations.</p>
+          <div className="flex justify-center">
+            <button 
+              onClick={handleApplyNow}
+              disabled={isSubmitting}
+              className="group relative px-12 py-6 rounded-2xl bg-black text-cyan-400 font-bold tracking-widest uppercase text-sm border border-cyan-500/50 hover:border-cyan-500 transition-all duration-300 ease-in-out hover:text-cyan-300 shadow-[0_0_20px_rgba(34,211,238,0.25)] hover:shadow-[0_0_35px_rgba(34,211,238,0.45)] active:translate-y-1 active:scale-[0.98] disabled:opacity-70 disabled:cursor-not-allowed"
+            >
+              <span className="flex items-center gap-3 relative z-10">
+                {isSubmitting ? (
+                  <>
+                    <Loader2 className="w-5 h-5 animate-spin" />
+                    SYNCING...
+                  </>
+                ) : (
+                  <>
+                    <Zap className="w-5 h-5 transition-transform duration-300 group-hover:scale-125" />
+                    Start Training
+                    <ArrowRight className="w-5 h-5 transition-all duration-300 group-hover:translate-x-2" />
+                  </>
+                )}
+              </span>
+              <div className="absolute inset-0 -z-10 bg-gradient-to-r from-cyan-600/25 to-blue-600/25 opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl rounded-md" />
+              <div className="absolute -inset-1 -z-10 bg-gradient-to-r from-cyan-600 to-blue-600 opacity-20 group-hover:opacity-30 blur-xl rounded-md transition-all duration-300 group-hover:blur-2xl" />
+            </button>
+          </div>
         </div>
       </section>
     </div>
