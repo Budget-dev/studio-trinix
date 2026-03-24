@@ -30,7 +30,7 @@ const SERVICES = [
     icon: FlaskConical,
     features: ["Virtualized Infrastructure", "Snapshots & Rollbacks", "Shared Team Workspaces"],
     btnText: "Access Lab Portal",
-    href: "/services#lab"
+    href: "/services/lab"
   }
 ];
 

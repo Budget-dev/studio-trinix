@@ -7,7 +7,7 @@ const SERVICES = [
     description: "High-performance virtual private servers with built-in DDoS protection and 99.9% uptime for your critical applications.",
     icon: Server,
     linkText: "View Details",
-    href: "/services#vps",
+    href: "/services/vps",
     features: ["NVMe SSD Storage", "DDoS Protection", "99.9% Uptime SLA"]
   },
   {
@@ -15,7 +15,7 @@ const SERVICES = [
     description: "24/7 Security Operations Center monitoring, threat hunting, and incident response to keep your business resilient.",
     icon: Shield,
     linkText: "Learn More",
-    href: "/services#soc",
+    href: "/services/soc",
     features: ["24/7 Monitoring", "Threat Intelligence", "Incident Response"]
   },
   {
@@ -23,7 +23,7 @@ const SERVICES = [
     description: "Virtual labs for vulnerability research and security testing in a controlled, isolated environment.",
     icon: FlaskConical,
     linkText: "Book a Demo",
-    href: "/services#lab",
+    href: "/services/lab",
     features: ["Sandbox Environment", "Vuln Research Tools", "Isolated Network"]
   }
 ]
