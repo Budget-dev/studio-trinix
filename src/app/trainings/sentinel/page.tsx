@@ -2,15 +2,11 @@
 
 import Image from "next/image";
 import { 
-  ShieldCheck, 
-  Target, 
   CheckCircle2,
   ArrowRight,
   Cloud,
   Search,
   Activity,
-  Cpu,
-  BarChart,
   Loader2,
   Zap,
   Globe
@@ -19,8 +15,6 @@ import {
   Table,
   TableBody,
   TableCell,
-  TableHead,
-  TableHeader,
   TableRow,
 } from "@/components/ui/table";
 import {
@@ -121,7 +115,7 @@ export default function SentinelPage() {
                       { k: "Technology", v: "Microsoft Sentinel" },
                       { k: "Platform", v: "Azure Cloud Native" },
                       { k: "Hands-on", v: "100% Cloud Sandbox" },
-                      { k: "Duration", v: "6 Weeks Intense" },
+                      { k: "Enrollment", v: "Contact for Access" },
                       { k: "Certification", v: "Trinix Sentinel Specialist" }
                     ].map((row, i) => (
                       <TableRow key={i} className="border-b border-white/5 hover:bg-white/5 transition-colors">
@@ -147,7 +141,7 @@ export default function SentinelPage() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {features.map((feature, idx) => (
-              <div key={idx} className="bg-white p-10 rounded-[2.5rem] shadow-sm border border-slate-100 hover:shadow-xl hover:border-[#00CCFF]/30 transition-all duration-500 group flex flex-col items-center text-center">
+              <div key={idx} className="bg-white p-10 rounded-[2.5rem] shadow-xl shadow-blue-900/5 border border-slate-100 hover:shadow-2xl hover:border-[#00CCFF]/30 transition-all duration-500 group flex flex-col items-center text-center">
                 <div className="bg-[#E6F7FF] p-5 rounded-2xl mb-8 group-hover:bg-[#00CCFF] transition-colors duration-500">
                   <feature.icon className="w-8 h-8 text-[#00CCFF] group-hover:text-white" />
                 </div>
@@ -193,7 +187,7 @@ export default function SentinelPage() {
                 {isSubmitting ? (
                   <>
                     <Loader2 className="w-5 h-5 animate-spin" />
-                    SYNCING...
+                    ESTABLISHING...
                   </>
                 ) : (
                   <>

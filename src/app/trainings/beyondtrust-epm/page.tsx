@@ -3,23 +3,18 @@
 import Image from "next/image";
 import { 
   ShieldCheck, 
-  Target, 
   CheckCircle2,
   ArrowRight,
   Monitor,
-  Activity,
-  Zap,
   Loader2,
-  Lock,
-  Cpu,
-  UserCheck
+  Zap,
+  UserCheck,
+  Cpu
 } from "lucide-react";
 import {
   Table,
   TableBody,
   TableCell,
-  TableHead,
-  TableHeader,
   TableRow,
 } from "@/components/ui/table";
 import {
@@ -120,7 +115,7 @@ export default function BeyondTrustEPMPage() {
                       { k: "Technology", v: "Privilege Management" },
                       { k: "Focus", v: "Endpoint Removal" },
                       { k: "Format", v: "High-Intensity Labs" },
-                      { k: "Platform", v: "Multi-OS (Win/Mac/Linux)" },
+                      { k: "Enrollment", v: "Contact for Details" },
                       { k: "Certification", v: "Trinix EPM Professional" }
                     ].map((row, i) => (
                       <TableRow key={i} className="border-b border-white/5 hover:bg-white/5 transition-colors">
@@ -146,7 +141,7 @@ export default function BeyondTrustEPMPage() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {features.map((feature, idx) => (
-              <div key={idx} className="bg-white p-10 rounded-[2.5rem] shadow-sm border border-slate-100 hover:shadow-xl hover:border-[#00CCFF]/30 transition-all duration-500 group flex flex-col items-center text-center">
+              <div key={idx} className="bg-white p-10 rounded-[2.5rem] shadow-xl shadow-blue-900/5 border border-slate-100 hover:shadow-2xl hover:border-[#00CCFF]/30 transition-all duration-500 group flex flex-col items-center text-center">
                 <div className="bg-[#E6F7FF] p-5 rounded-2xl mb-8 group-hover:bg-[#00CCFF] transition-colors duration-500">
                   <feature.icon className="w-8 h-8 text-[#00CCFF] group-hover:text-white" />
                 </div>
@@ -181,7 +176,7 @@ export default function BeyondTrustEPMPage() {
       <section className="bg-[#0F172A] py-24 relative overflow-hidden">
         <div className="container mx-auto px-4 relative z-10 text-center">
           <h2 className="font-headline text-4xl md:text-6xl font-bold text-white mb-6">Enforce Least Privilege Everywhere</h2>
-          <p className="text-slate-400 text-lg md:text-xl mb-12 max-w-2xl mx-auto font-medium">Protect your endpoints from the ground up. Master EPM today.</p>
+          <p className="text-slate-400 text-lg md:text-xl mb-12 max-w-2xl mx-auto font-medium">Protect your endpoints from the ground up. Contact for details.</p>
           <div className="flex justify-center">
             <button 
               onClick={handleApplyNow}

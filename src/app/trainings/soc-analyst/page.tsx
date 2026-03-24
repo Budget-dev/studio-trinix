@@ -3,27 +3,19 @@
 import Image from "next/image";
 import { 
   ShieldCheck, 
-  Users, 
   Target, 
-  CreditCard, 
-  PlayCircle, 
-  FileCode2, 
-  Lightbulb, 
-  UserPlus,
   CheckCircle2,
   ArrowRight,
   Monitor,
   Activity,
   Zap,
-  Loader2
+  Loader2,
+  UserPlus
 } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import {
   Table,
   TableBody,
   TableCell,
-  TableHead,
-  TableHeader,
   TableRow,
 } from "@/components/ui/table";
 import {
@@ -121,7 +113,7 @@ export default function SOCAnalystPage() {
                 <Table>
                   <TableBody>
                     {[
-                      { k: "Batch Date", v: "September 20th, 2025" },
+                      { k: "Enrollment", v: "Contact for Details" },
                       { k: "Training Mode", v: "Elite Hybrid (Online/Offline)" },
                       { k: "Duration", v: "60 Days High Intensity" },
                       { k: "Lab Access", v: "24/7 Virtual Research Lab" },
@@ -150,7 +142,7 @@ export default function SOCAnalystPage() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {features.map((feature, idx) => (
-              <div key={idx} className="bg-white p-10 rounded-[2.5rem] shadow-sm border border-slate-100 hover:shadow-xl hover:border-[#00CCFF]/30 transition-all duration-500 group flex flex-col items-center text-center">
+              <div key={idx} className="bg-white p-10 rounded-[2.5rem] shadow-xl shadow-blue-900/5 border border-slate-100 hover:shadow-2xl hover:border-[#00CCFF]/30 transition-all duration-500 group flex flex-col items-center text-center">
                 <div className="bg-[#E6F7FF] p-5 rounded-2xl mb-8 group-hover:bg-[#00CCFF] transition-colors duration-500">
                   <feature.icon className="w-8 h-8 text-[#00CCFF] group-hover:text-white" />
                 </div>
@@ -162,7 +154,7 @@ export default function SOCAnalystPage() {
         </div>
       </section>
 
-      {/* Curriculum */}
+      {/* Syllabus */}
       <section className="py-24 bg-white">
         <div className="container mx-auto px-4 max-w-4xl">
           <h2 className="font-headline text-3xl md:text-4xl font-bold text-[#0F172A] text-center mb-16">The Mastery Path Syllabus</h2>
@@ -185,7 +177,7 @@ export default function SOCAnalystPage() {
       <section className="bg-[#0F172A] py-24 relative overflow-hidden">
         <div className="container mx-auto px-4 relative z-10 text-center">
           <h2 className="font-headline text-4xl md:text-6xl font-bold text-white mb-6">Launch Your Career in Defense</h2>
-          <p className="text-slate-400 text-lg md:text-xl mb-12 max-w-2xl mx-auto font-medium">Limited spots available for the September cohort. Join the next generation of cybersecurity warriors.</p>
+          <p className="text-slate-400 text-lg md:text-xl mb-12 max-w-2xl mx-auto font-medium">Join the next generation of cybersecurity warriors. Master operational readiness.</p>
           
           <div className="flex justify-center">
             <button 

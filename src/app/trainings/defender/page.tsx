@@ -3,24 +3,19 @@
 import Image from "next/image";
 import { 
   ShieldCheck, 
-  Target, 
   CheckCircle2,
   ArrowRight,
-  Activity,
-  Cpu,
-  Loader2,
-  Zap,
   Globe,
   Monitor,
   Search,
-  Radio
+  Radio,
+  Loader2,
+  Zap
 } from "lucide-react";
 import {
   Table,
   TableBody,
   TableCell,
-  TableHead,
-  TableHeader,
   TableRow,
 } from "@/components/ui/table";
 import {
@@ -120,7 +115,7 @@ export default function DefenderPage() {
                     {[
                       { k: "Technology", v: "Microsoft Defender / EDR" },
                       { k: "Format", v: "Enterprise-Scale Labs" },
-                      { k: "Next Batch", v: "October 10th, 2025" },
+                      { k: "Enrollment", v: "Open Cohorts" },
                       { k: "Labs", v: "100-Device Live Fleet" },
                       { k: "Certification", v: "Trinix Defender Expert" }
                     ].map((row, i) => (
@@ -147,7 +142,7 @@ export default function DefenderPage() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {features.map((feature, idx) => (
-              <div key={idx} className="bg-white p-10 rounded-[2.5rem] shadow-sm border border-slate-100 hover:shadow-xl hover:border-[#00CCFF]/30 transition-all duration-500 group flex flex-col items-center text-center">
+              <div key={idx} className="bg-white p-10 rounded-[2.5rem] shadow-xl shadow-blue-900/5 border border-slate-100 hover:shadow-2xl hover:border-[#00CCFF]/30 transition-all duration-500 group flex flex-col items-center text-center">
                 <div className="bg-[#E6F7FF] p-5 rounded-2xl mb-8 group-hover:bg-[#00CCFF] transition-colors duration-500">
                   <feature.icon className="w-8 h-8 text-[#00CCFF] group-hover:text-white" />
                 </div>
@@ -182,7 +177,7 @@ export default function DefenderPage() {
       <section className="bg-[#0F172A] py-24 relative overflow-hidden">
         <div className="container mx-auto px-4 relative z-10 text-center">
           <h2 className="font-headline text-4xl md:text-6xl font-bold text-white mb-6">Master the Modern Fleet</h2>
-          <p className="text-slate-400 text-lg md:text-xl mb-12 max-w-2xl mx-auto font-medium">Become the Defender specialist that the industry is looking for.</p>
+          <p className="text-slate-400 text-lg md:text-xl mb-12 max-w-2xl mx-auto font-medium">Become the Defender specialist that the industry is looking for. Contact for details.</p>
           <div className="flex justify-center">
             <button 
               onClick={handleApplyNow}
@@ -193,7 +188,7 @@ export default function DefenderPage() {
                 {isSubmitting ? (
                   <>
                     <Loader2 className="w-5 h-5 animate-spin" />
-                    SEARCHING...
+                    ESTABLISHING...
                   </>
                 ) : (
                   <>

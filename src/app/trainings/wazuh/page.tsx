@@ -2,13 +2,9 @@
 
 import Image from "next/image";
 import { 
-  ShieldCheck, 
-  Target, 
   CheckCircle2,
   ArrowRight,
   Database,
-  Search,
-  Activity,
   Cpu,
   Loader2,
   Zap,
@@ -18,8 +14,6 @@ import {
   Table,
   TableBody,
   TableCell,
-  TableHead,
-  TableHeader,
   TableRow,
 } from "@/components/ui/table";
 import {
@@ -55,9 +49,9 @@ export default function WazuhPage() {
 
   const features = [
     { title: "Open Source Freedom", desc: "Learn to build enterprise-grade security without the multi-million dollar license fees of commercial SIEMs.", icon: Code },
-    { title: "Rule Engineering", desc: "Dedicated sessions on writing custom XML decoders and rules, a critical skill for specialized application monitoring.", icon: FileCode2 },
-    { title: "XDR Sandbox", desc: "Access a live lab environment with multiple agents across different operating systems to practice real-time defense.", icon: Cpu },
     { title: "Active Defense", desc: "Master the art of 'Active Response'—automatically neutralizing threats the moment they are detected on the network.", icon: Zap },
+    { title: "XDR Sandbox", desc: "Access a live lab environment with multiple agents across different operating systems to practice real-time defense.", icon: Cpu },
+    { title: "Data Ingestion", desc: "Learn to scale log ingestion for massive enterprises using open-source indexer clusters and specialized decoders.", icon: Database },
   ];
 
   return (
@@ -121,7 +115,7 @@ export default function WazuhPage() {
                       { k: "Role", v: "Security Engineer" },
                       { k: "Type", v: "Open Source Professional" },
                       { k: "Hands-on", v: "Agent & Manager Labs" },
-                      { k: "Certification", v: "Trinix Wazuh Specialist" }
+                      { k: "Enrollment", v: "Direct Admission" }
                     ].map((row, i) => (
                       <TableRow key={i} className="border-b border-white/5 hover:bg-white/5 transition-colors">
                         <TableCell className="text-slate-400 font-medium text-sm py-5 px-0">{row.k}</TableCell>
@@ -146,7 +140,7 @@ export default function WazuhPage() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {features.map((feature, idx) => (
-              <div key={idx} className="bg-white p-10 rounded-[2.5rem] shadow-sm border border-slate-100 hover:shadow-xl hover:border-[#00CCFF]/30 transition-all duration-500 group flex flex-col items-center text-center">
+              <div key={idx} className="bg-white p-10 rounded-[2.5rem] shadow-xl shadow-blue-900/5 border border-slate-100 hover:shadow-2xl hover:border-[#00CCFF]/30 transition-all duration-500 group flex flex-col items-center text-center">
                 <div className="bg-[#E6F7FF] p-5 rounded-2xl mb-8 group-hover:bg-[#00CCFF] transition-colors duration-500">
                   <feature.icon className="w-8 h-8 text-[#00CCFF] group-hover:text-white" />
                 </div>

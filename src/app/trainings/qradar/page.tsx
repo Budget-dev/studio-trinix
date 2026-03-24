@@ -2,10 +2,6 @@
 
 import Image from "next/image";
 import { 
-  ShieldCheck, 
-  Target, 
-  PlayCircle, 
-  FileCode2, 
   CheckCircle2,
   ArrowRight,
   Database,
@@ -13,14 +9,13 @@ import {
   Activity,
   Cpu,
   Loader2,
-  Zap
+  Zap,
+  FileCode2
 } from "lucide-react";
 import {
   Table,
   TableBody,
   TableCell,
-  TableHead,
-  TableHeader,
   TableRow,
 } from "@/components/ui/table";
 import {
@@ -120,7 +115,7 @@ export default function QRadarPage() {
                     {[
                       { k: "Technology", v: "IBM QRadar SIEM" },
                       { k: "Focus", v: "Engineering & Analysis" },
-                      { k: "Next Batch", v: "October 12th, 2025" },
+                      { k: "Enrollment", v: "Contact for Details" },
                       { k: "Hands-on", v: "80% Live Labs" },
                       { k: "Certification", v: "Trinix QRadar Specialist" }
                     ].map((row, i) => (
@@ -147,7 +142,7 @@ export default function QRadarPage() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {features.map((feature, idx) => (
-              <div key={idx} className="bg-white p-10 rounded-[2.5rem] shadow-sm border border-slate-100 hover:shadow-xl hover:border-[#00CCFF]/30 transition-all duration-500 group flex flex-col items-center text-center">
+              <div key={idx} className="bg-white p-10 rounded-[2.5rem] shadow-xl shadow-blue-900/5 border border-slate-100 hover:shadow-2xl hover:border-[#00CCFF]/30 transition-all duration-500 group flex flex-col items-center text-center">
                 <div className="bg-[#E6F7FF] p-5 rounded-2xl mb-8 group-hover:bg-[#00CCFF] transition-colors duration-500">
                   <feature.icon className="w-8 h-8 text-[#00CCFF] group-hover:text-white" />
                 </div>
