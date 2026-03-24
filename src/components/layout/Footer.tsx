@@ -29,7 +29,7 @@ export function Footer() {
               <li><Link href="/about" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Our Story</Link></li>
               <li><Link href="/about" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Our Mission</Link></li>
               <li><Link href="/courses" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Trainings</Link></li>
-              <li><Link href="/contact" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Careers</Link></li>
+              <li><Link href="/contact" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Contact Us</Link></li>
             </ul>
           </div>
 
@@ -37,9 +37,9 @@ export function Footer() {
           <div className="md:col-span-4">
             <h4 className="font-headline text-sm font-bold text-[#1A1A1A] mb-6 uppercase tracking-wider">Legal</h4>
             <ul className="space-y-4">
-              <li><Link href="#" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Privacy Policy</Link></li>
-              <li><Link href="#" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Terms of Service</Link></li>
-              <li><Link href="#" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Cookie Policy</Link></li>
+              <li><Link href="/privacy-policy" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Privacy Policy</Link></li>
+              <li><Link href="/terms-of-service" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Terms of Service</Link></li>
+              <li><Link href="/cookie-policy" className="text-slate-400 hover:text-[#00CCFF] text-xs font-medium transition-colors">Cookie Policy</Link></li>
             </ul>
           </div>
         </div>
