@@ -20,7 +20,7 @@ export function Navbar() {
       href: "/services",
       icon: Server,
       subItems: [
-        { name: "Virtual Private Servers", href: "/services#vps", desc: "Elite cloud infrastructure", icon: Server },
+        { name: "Virtual Private Servers", href: "/services/vps", desc: "Elite cloud infrastructure", icon: Server },
         { name: "SOC as a Service", href: "/services#soc", desc: "24/7 Managed surveillance", icon: ShieldAlert },
         { name: "LAB as a Service", href: "/services#lab", desc: "Sandbox research environments", icon: Activity },
       ]

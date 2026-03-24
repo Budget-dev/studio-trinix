@@ -11,7 +11,8 @@ const SERVICES = [
     description: "High-performance, scalable hosting solutions for your critical applications. Experience dedicated resources and lightning-fast speeds.",
     icon: Cloud,
     features: ["NVMe SSD Storage", "Instant Provisioning", "Advanced DDoS Protection"],
-    btnText: "Explore VPS Plans"
+    btnText: "Explore VPS Plans",
+    href: "/services/vps"
   },
   {
     id: "soc",
@@ -19,7 +20,8 @@ const SERVICES = [
     description: "24/7 security monitoring and incident response to protect your digital assets. Our experts watch over your environment so you don't have to.",
     icon: Shield,
     features: ["Real-time Threat Detection", "Managed SIEM & Log Analysis", "Full Compliance Reporting"],
-    btnText: "View Security Stack"
+    btnText: "View Security Stack",
+    href: "/services#soc"
   },
   {
     id: "lab",
@@ -27,7 +29,8 @@ const SERVICES = [
     description: "On-demand sandboxed environments for testing and development. Launch complex network topologies in minutes for research or training.",
     icon: FlaskConical,
     features: ["Virtualized Infrastructure", "Snapshots & Rollbacks", "Shared Team Workspaces"],
-    btnText: "Access Lab Portal"
+    btnText: "Access Lab Portal",
+    href: "/services#lab"
   }
 ];
 
@@ -77,9 +80,11 @@ export default function ServicesPage() {
                     ))}
                   </ul>
                   <div className="action mt-auto w-full">
-                    <button className="plan-button w-full h-14 bg-[#00CCFF] hover:bg-[#00B8E6] text-white font-bold uppercase tracking-widest text-[11px] rounded-xl shadow-lg shadow-[#00CCFF]/20 transition-all active:scale-95">
-                      {service.btnText}
-                    </button>
+                    <Link href={service.href} className="w-full">
+                      <button className="plan-button w-full h-14 bg-[#00CCFF] hover:bg-[#00B8E6] text-white font-bold uppercase tracking-widest text-[11px] rounded-xl shadow-lg shadow-[#00CCFF]/20 transition-all active:scale-95">
+                        {service.btnText}
+                      </button>
+                    </Link>
                   </div>
                 </div>
               </div>
