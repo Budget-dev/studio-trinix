@@ -21,7 +21,7 @@ const SERVICES = [
     icon: Shield,
     features: ["Real-time Threat Detection", "Managed SIEM & Log Analysis", "Full Compliance Reporting"],
     btnText: "View Security Stack",
-    href: "/services#soc"
+    href: "/services/soc"
   },
   {
     id: "lab",
