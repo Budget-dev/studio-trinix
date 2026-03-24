@@ -1,3 +1,4 @@
+
 'use client';
 
 import { Cloud, Shield, FlaskConical, CheckCircle2, Headset, ShieldCheck, ArrowRight } from "lucide-react";
@@ -12,7 +13,7 @@ const SERVICES = [
     icon: Cloud,
     features: ["NVMe SSD Storage", "Instant Provisioning", "Advanced DDoS Protection"],
     btnText: "Explore VPS Plans",
-    href: "/services/vps"
+    href: "/contact"
   },
   {
     id: "soc",
@@ -21,7 +22,7 @@ const SERVICES = [
     icon: Shield,
     features: ["Real-time Threat Detection", "Managed SIEM & Log Analysis", "Full Compliance Reporting"],
     btnText: "View Security Stack",
-    href: "/services/soc"
+    href: "/contact"
   },
   {
     id: "lab",
@@ -30,7 +31,7 @@ const SERVICES = [
     icon: FlaskConical,
     features: ["Virtualized Infrastructure", "Snapshots & Rollbacks", "Shared Team Workspaces"],
     btnText: "Access Lab Portal",
-    href: "/services/lab"
+    href: "/contact"
   }
 ];
 
@@ -129,7 +130,7 @@ export default function ServicesPage() {
             <p className="text-slate-400 text-lg md:text-xl mb-12 font-medium">
               Join thousands of organizations that trust Trinix Global for elite infrastructure and defensive surveillance.
             </p>
-            <Button size="lg" className="bg-[#00CCFF] hover:bg-[#00B8E6] text-white font-bold uppercase tracking-widest text-[12px] h-16 px-12 rounded-2xl shadow-2xl shadow-[#00CCFF]/30 transition-all hover:scale-105 active:scale-95" asChild>
+            <Button size="lg" className="bg-[#00CCFF] hover:bg-[#00B8E6] text-white font-bold uppercase tracking-widest text-[12px] h-16 px-12 rounded-2xl shadow-2xl shadow-[#00CCFF]/20 transition-all hover:scale-105 active:scale-95" asChild>
               <Link href="/contact" className="flex items-center gap-3">
                 Establish Connection <ArrowRight className="w-5 h-5" />
               </Link>

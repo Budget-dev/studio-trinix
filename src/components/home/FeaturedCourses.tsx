@@ -1,3 +1,4 @@
+
 import Link from "next/link"
 import Image from "next/image"
 import { COURSES } from "@/components/courses/CourseData"
@@ -16,16 +17,16 @@ export function FeaturedCourses() {
             </p>
           </div>
           <Link 
-            href="/courses" 
+            href="/contact" 
             className="text-[#00CCFF] font-bold text-xs uppercase tracking-widest border-b-2 border-[#00CCFF] pb-1 hover:text-[#00B8E6] hover:border-[#00B8E6] transition-colors self-start md:self-end mb-1"
           >
-            View All Trainings
+            Inquire for All Trainings
           </Link>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {COURSES.map((course) => (
-            <div key={course.id} className="group cursor-pointer">
+            <Link key={course.id} href="/contact" className="group cursor-pointer">
               <div className="relative aspect-[4/3] rounded-xl overflow-hidden mb-5 bg-slate-100">
                 <Image 
                   src={course.thumbnail} 
@@ -40,7 +41,7 @@ export function FeaturedCourses() {
               <p className="text-[#64748B] text-xs font-medium">
                 {course.description}
               </p>
-            </div>
+            </Link>
           ))}
         </div>
       </div>

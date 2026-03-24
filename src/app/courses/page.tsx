@@ -1,3 +1,4 @@
+
 'use client';
 
 import { Shield, BarChart3, Radio, Key, ArrowRight, Activity, Cpu } from "lucide-react";
@@ -12,7 +13,7 @@ const PROGRAMS = [
     description: "Master Security Operations Center workflows. Specialized tracks for SOC Analyst and SOC Administration roles.",
     icon: Shield,
     footerLeft: "Analyst & Admin Track",
-    href: "/trainings/soc-analyst"
+    href: "/contact"
   },
   {
     id: "siem-training",
@@ -20,7 +21,7 @@ const PROGRAMS = [
     description: "Deep dive into enterprise log management with IBM QRadar, Splunk, Microsoft Sentinel, and Wazuh open-source SIEM.",
     icon: BarChart3,
     footerLeft: "Multi-Platform",
-    href: "/trainings/qradar"
+    href: "/contact"
   },
   {
     id: "edr-training",
@@ -28,7 +29,7 @@ const PROGRAMS = [
     description: "Advanced endpoint detection and response strategies. Hands-on training featuring Microsoft Defender for Endpoint.",
     icon: Radio,
     footerLeft: "Endpoint Focus",
-    href: "/trainings/defender"
+    href: "/contact"
   },
   {
     id: "pam-training",
@@ -36,7 +37,7 @@ const PROGRAMS = [
     description: "Secure privileged access across the enterprise using industry leaders CyberArk and BeyondTrust PAM solutions.",
     icon: Key,
     footerLeft: "Privileged Access",
-    href: "/trainings/cyberark-pam"
+    href: "/contact"
   },
   {
     id: "epm-training",
@@ -44,7 +45,7 @@ const PROGRAMS = [
     description: "Endpoint Privilege Management deployment and policy orchestration with CyberArk EPM and BeyondTrust.",
     icon: Activity,
     footerLeft: "Identity & Policy",
-    href: "/trainings/cyberark-epm"
+    href: "/contact"
   }
 ];
 
@@ -116,7 +117,7 @@ export default function TrainingsPage() {
                     href={program.href}
                     className="flex items-center gap-3 text-[#0F172A] font-bold text-[11px] uppercase tracking-widest hover:text-[#00CCFF] transition-all group"
                   >
-                    View Modules <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-2" />
+                    Inquire Now <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-2" />
                   </Link>
                 </div>
               </div>

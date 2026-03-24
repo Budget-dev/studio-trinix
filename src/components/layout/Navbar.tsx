@@ -111,8 +111,8 @@ export function Navbar() {
                     </div>
                   ))}
                   <div className="col-span-3 pt-6 mt-4 border-t border-slate-100">
-                    <Link href={item.href} className="flex items-center justify-between px-6 py-4 bg-slate-50 hover:bg-[#00CCFF] rounded-2xl transition-all group/all">
-                      <span className="text-xs font-black uppercase tracking-widest text-slate-600 group-hover/all:text-white">Explore Detailed Training Catalog</span>
+                    <Link href="/contact" className="flex items-center justify-between px-6 py-4 bg-slate-50 hover:bg-[#00CCFF] rounded-2xl transition-all group/all">
+                      <span className="text-xs font-black uppercase tracking-widest text-slate-600 group-hover/all:text-white">Inquire for Enrollment Details</span>
                       <div className="bg-white/20 p-1.5 rounded-full group-hover/all:translate-x-2 transition-transform">
                         <ArrowRight className="w-5 h-5 text-[#00CCFF] group-hover/all:text-white" />
                       </div>
@@ -152,7 +152,7 @@ export function Navbar() {
             )
           ))}
           <Button size="sm" className="bg-[#0F172A] hover:bg-[#00CCFF] text-[11px] font-black tracking-[0.2em] px-8 h-12 rounded-xl transition-all shadow-xl shadow-blue-900/10" asChild>
-            <Link href="/auth/login">LOGIN</Link>
+            <Link href="/contact">INQUIRE</Link>
           </Button>
         </div>
 
@@ -207,7 +207,7 @@ export function Navbar() {
               ))}
               <DropdownMenuSeparator className="my-6" />
               <Button className="w-full bg-[#00CCFF] hover:bg-[#00B8E6] h-14 rounded-2xl text-[12px] font-black tracking-widest shadow-2xl shadow-[#00CCFF]/20" asChild>
-                <Link href="/auth/register">ENROLL NOW</Link>
+                <Link href="/contact">ENROLL NOW</Link>
               </Button>
             </DropdownMenuContent>
           </DropdownMenu>

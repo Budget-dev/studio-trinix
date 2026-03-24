@@ -1,3 +1,4 @@
+
 'use client';
 
 import Image from "next/image";
@@ -25,21 +26,9 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { useState } from "react";
+import Link from "next/link";
 
 export default function SOCAnalystPage() {
-  const [isSubmitting, setIsSubmitting] = useState(false);
-
-  const handleApplyNow = () => {
-    setIsSubmitting(true);
-    setTimeout(() => {
-      const phoneNumber = "918001234567";
-      const message = "Hello Trinix Global, I want to enroll in the SOC Analyst training program.";
-      const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
-      window.open(url, '_blank');
-      setIsSubmitting(false);
-    }, 2500);
-  };
-
   const curriculum = [
     { id: "item-1", title: "Module 1: SOC Fundamentals & Team Dynamics", content: "Introduction to Security Operations Centers. Understand Tier 1, 2, and 3 roles, shift handovers, and how a modern SOC integrates with the rest of the IT organization. Learn about the 'Blue Team' mindset and defensive strategies." },
     { id: "item-2", title: "Module 2: Advanced Networking for Defenders", content: "Deep dive into the OSI model, TCP/IP stack, and packet-level analysis. Master tools like Wireshark to identify anomalous traffic, understand DNS security, and analyze HTTP/HTTPS protocols for hidden threats." },
@@ -180,28 +169,18 @@ export default function SOCAnalystPage() {
           <p className="text-slate-400 text-lg md:text-xl mb-12 max-w-2xl mx-auto font-medium">Join the next generation of cybersecurity warriors. Master operational readiness.</p>
           
           <div className="flex justify-center">
-            <button 
-              onClick={handleApplyNow}
-              disabled={isSubmitting}
-              className="group relative px-12 py-6 rounded-2xl bg-black text-cyan-400 font-bold tracking-widest uppercase text-sm border border-cyan-500/50 hover:border-cyan-500 transition-all duration-300 ease-in-out hover:text-cyan-300 shadow-[0_0_20px_rgba(34,211,238,0.25)] hover:shadow-[0_0_35px_rgba(34,211,238,0.45)] active:translate-y-1 active:scale-[0.98] disabled:opacity-70 disabled:cursor-not-allowed"
+            <Link 
+              href="/contact"
+              className="group relative px-12 py-6 rounded-2xl bg-black text-cyan-400 font-bold tracking-widest uppercase text-sm border border-cyan-500/50 hover:border-cyan-500 transition-all duration-300 ease-in-out hover:text-cyan-300 shadow-[0_0_20px_rgba(34,211,238,0.25)] hover:shadow-[0_0_35px_rgba(34,211,238,0.45)] active:translate-y-1 active:scale-[0.98]"
             >
               <span className="flex items-center gap-3 relative z-10">
-                {isSubmitting ? (
-                  <>
-                    <Loader2 className="w-5 h-5 animate-spin" />
-                    ESTABLISHING...
-                  </>
-                ) : (
-                  <>
-                    <Zap className="w-5 h-5 transition-transform duration-300 group-hover:scale-125" />
-                    Secure Your Spot
-                    <ArrowRight className="w-5 h-5 transition-all duration-300 group-hover:translate-x-2" />
-                  </>
-                )}
+                <Zap className="w-5 h-5 transition-transform duration-300 group-hover:scale-125" />
+                Inquire for Enrollment
+                <ArrowRight className="w-5 h-5 transition-all duration-300 group-hover:translate-x-2" />
               </span>
               <div className="absolute inset-0 -z-10 bg-gradient-to-r from-cyan-600/25 to-blue-600/25 opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-xl rounded-md" />
               <div className="absolute -inset-1 -z-10 bg-gradient-to-r from-cyan-600 to-blue-600 opacity-20 group-hover:opacity-30 blur-xl rounded-md transition-all duration-300 group-hover:blur-2xl" />
-            </button>
+            </Link>
           </div>
         </div>
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,204,255,0.05),transparent)] pointer-events-none" />

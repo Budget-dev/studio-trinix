@@ -1,3 +1,4 @@
+
 import Link from "next/link"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
@@ -49,13 +50,13 @@ export function Hero() {
                 asChild
                 className="w-full sm:w-auto bg-[#00CCFF] hover:bg-[#00B8E6] text-white h-14"
               >
-                <Link href="/auth/register" className="flex items-center justify-center gap-2">
+                <Link href="/contact" className="flex items-center justify-center gap-2">
                   Get Started
                   <ArrowRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />
                 </Link>
               </Button>
               
-              <Link href="/courses" className="continue-application w-full sm:w-auto justify-center">
+              <Link href="/contact" className="continue-application w-full sm:w-auto justify-center">
                 <div>
                   <div className="pencil" />
                   <div className="folder">
