@@ -1,15 +1,25 @@
 
 "use client"
 
+import { useState, useEffect } from "react"
 import { Progress } from "@/components/ui/progress"
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card"
-import { COURSES } from "@/components/courses/CourseData"
+import { ALL_COURSES } from "@/components/courses/CourseData"
 import { BookOpen, CheckCircle2, Trophy, Clock, PlayCircle } from "lucide-react"
 import Link from "next/link"
 import Image from "next/image"
 
 export default function DashboardPage() {
-  const enrolledCourses = COURSES.filter(c => c.enrolled)
+  const [enrolledCourses, setEnrolledCourses] = useState<any[]>([])
+
+  useEffect(() => {
+    // Simulate enrolled courses from the master list after hydration
+    const courses = ALL_COURSES.slice(0, 2).map(course => ({
+      ...course,
+      progress: 45, 
+    }))
+    setEnrolledCourses(courses)
+  }, [])
   
   return (
     <div className="container mx-auto px-4 py-12">
@@ -76,13 +86,13 @@ export default function DashboardPage() {
           <Card key={course.id} className="group hover:border-primary transition-all duration-300 overflow-hidden shadow-sm">
             <div className="flex flex-col sm:flex-row">
               <div className="w-full sm:w-48 relative h-48 sm:h-auto">
-                <Image src={course.thumbnail} alt={course.title} fill className="object-cover" />
+                <Image src={course.image} alt={course.title} fill className="object-cover" />
               </div>
               <div className="flex-1 p-6">
                 <div className="flex justify-between items-start mb-4">
                   <div>
                     <h3 className="font-headline font-bold text-lg mb-1">{course.title}</h3>
-                    <p className="text-sm text-muted-foreground">Next: Module 4 - Advanced Packet Snipping</p>
+                    <p className="text-sm text-muted-foreground">Next: Module 4 - Advanced Network Analysis</p>
                   </div>
                   <div className="text-right">
                     <div className="text-sm font-bold text-primary">{course.progress}%</div>
@@ -90,7 +100,7 @@ export default function DashboardPage() {
                 </div>
                 <Progress value={course.progress} className="h-2 mb-6" />
                 <div className="flex gap-3">
-                  <Link href={`/courses/${course.id}`} className="flex-grow">
+                  <Link href={course.href} className="flex-grow">
                     <button className="w-full py-2 px-4 rounded-lg bg-secondary text-secondary-foreground hover:bg-secondary/90 transition-colors text-sm font-bold uppercase tracking-wider">
                       Resume Training
                     </button>

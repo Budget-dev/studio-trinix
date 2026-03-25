@@ -1,7 +1,9 @@
 
+"use client"
+
 import Link from "next/link"
 import Image from "next/image"
-import { COURSES } from "@/components/courses/CourseData"
+import { ALL_COURSES } from "@/components/courses/CourseData"
 
 export function FeaturedCourses() {
   return (
@@ -17,19 +19,19 @@ export function FeaturedCourses() {
             </p>
           </div>
           <Link 
-            href="/contact" 
+            href="/courses" 
             className="text-[#00CCFF] font-bold text-xs uppercase tracking-widest border-b-2 border-[#00CCFF] pb-1 hover:text-[#00B8E6] hover:border-[#00B8E6] transition-colors self-start md:self-end mb-1"
           >
-            Inquire for All Trainings
+            Explore All Courses
           </Link>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-          {COURSES.map((course) => (
-            <Link key={course.id} href="/contact" className="group cursor-pointer">
+          {ALL_COURSES.slice(0, 4).map((course) => (
+            <Link key={course.id} href={course.href} className="group cursor-pointer">
               <div className="relative aspect-[4/3] rounded-xl overflow-hidden mb-5 bg-slate-100">
                 <Image 
-                  src={course.thumbnail} 
+                  src={course.image} 
                   alt={course.title} 
                   fill 
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -38,7 +40,7 @@ export function FeaturedCourses() {
               <h3 className="font-headline text-lg font-bold text-[#0F172A] mb-1">
                 {course.title}
               </h3>
-              <p className="text-[#64748B] text-xs font-medium">
+              <p className="text-[#64748B] text-xs font-medium line-clamp-2">
                 {course.description}
               </p>
             </Link>
